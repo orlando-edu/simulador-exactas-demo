@@ -1,0 +1,136 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Funciones, Límites y Continuidad",
+    "categoria": "Dominio, Imagen y Definición de Función",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cuál es el dominio natural (máximo subconjunto de números reales) de la función f(x) = 1 / (x - 3)?",
+    "opciones": [
+      "Todos los números reales distintos de 3: R \\ {3}",
+      "Todos los números reales mayores que 3: (3, +∞)",
+      "Todos los números reales: R",
+      "Solo los números reales menores que 3: (-∞, 3)"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La división por cero no está definida en R, por lo que debe excluirse el valor de x que anula el denominador: x - 3 = 0 ⇔ x = 3.",
+    "respuesta_ampliada": {
+      "teoria": "Para funciones racionales de la forma P(x)/Q(x), el dominio natural está formado por todos los x ∈ R tales que Q(x) ≠ 0.",
+      "ejemplo": "En f(x) = 1/(x - 3), x = 3 anula el denominador, por lo que Dom(f) = (-∞, 3) ∪ (3, +∞)."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Cálculo Diferencial — Derivadas y Aplicaciones",
+    "categoria": "Monotonía y Extremos Relativos",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué es un punto crítico (o número crítico) c en el dominio de una función f?",
+    "opciones": [
+      "Un valor c ∈ Dom(f) tal que f'(c) = 0 o bien no existe f'(c)",
+      "Cualquier raíz de f(x) = 0",
+      "Un punto fuera del dominio de f",
+      "Únicamente los puntos donde f''(c) = 0"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Según el Teorema de Fermat para extremos locales, los extremos relativos interiores solo pueden presentarse en puntos críticos (donde f' se anula o no existe).",
+    "respuesta_ampliada": {
+      "teoria": "No todo punto crítico es necesariamente un extremo relativo (por ejemplo, f(x) = x^3 tiene f'(0) = 0 pero no tiene máximo ni mínimo en 0).",
+      "ejemplo": "Para f(x) = x^2 - 4x + 1, f'(x) = 2x - 4 = 0 ⇒ x = 2 es el único punto crítico."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Cálculo Integral — Primitivas, Integral Definida y Aplicaciones",
+    "categoria": "Integración del Cálculo Integral",
+    "dificultad": "Difícil",
+    "pregunta": "¿Por qué el Teorema Fundamental del Cálculo se considera el puente central entre el Cálculo Diferencial y el Cálculo Integral?",
+    "opciones": [
+      "Porque demuestra que la derivación y la integración son procesos inversos entre sí y permite calcular integrales definidas (límites de sumas de Riemann) mediante primitivas sin tener que calcular límites de sumatorias infinitas",
+      "Porque elimina la necesidad de estudiar funciones continuas",
+      "Porque afirma que toda integral vale 1",
+      "Porque reemplaza todas las derivadas por polinomios de grado 1"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Une el problema geométrico de la tangente/tasa de cambio (derivada) con el problema del área/acumulación (integral definida) mediante la antiderivación.",
+    "respuesta_ampliada": {
+      "teoria": "Sus dos partes (derivada de la integral indefinida con límite variable y Regla de Barrow) constituyen el núcleo del análisis matemático en 6º año.",
+      "ejemplo": "d/dx ∫_a^x f(t) dt = f(x) y ∫_a^b f(x) dx = F(b) - F(a)."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Trigonometría Analítica, Vectores y Geometría Analítica",
+    "categoria": "Vectores en R^2 y R^3: Módulo y Producto Escalar",
+    "dificultad": "Fácil",
+    "pregunta": "Dados los vectores u = (2, -3) y v = (4, 1) en R^2, ¿cuál es su producto escalar (o producto punto) u · v?",
+    "opciones": [
+      "5",
+      "11",
+      "-5",
+      "(8, -3)"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "El producto escalar es la suma de los productos de componentes homólogas: u · v = (2)(4) + (-3)(1) = 8 - 3 = 5.",
+    "respuesta_ampliada": {
+      "teoria": "El producto escalar de dos vectores produce un número real (escalar), no un vector.",
+      "ejemplo": "(2)(4) + (-3)(1) = 8 - 3 = 5."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5: Probabilidad y Estadística",
+    "categoria": "Espacio Muestral, Sucesos y Regla de Laplace",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué significa que dos sucesos A y B sean mutuamente excluyentes (o disjuntos)?",
+    "opciones": [
+      "Que no pueden ocurrir simultáneamente (A ∩ B = ∅), por lo que P(A ∩ B) = 0 y P(A ∪ B) = P(A) + P(B)",
+      "Que la ocurrencia de A no altera la probabilidad de B",
+      "Que A está contenido dentro de B",
+      "Que P(A) + P(B) = 0"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Dos sucesos son disjuntos cuando su intersección es vacía; en ese caso la probabilidad de la unión es la suma directa P(A) + P(B).",
+    "respuesta_ampliada": {
+      "teoria": "Para sucesos generales (no necesariamente disjuntos), la regla de la adición es P(A ∪ B) = P(A) + P(B) - P(A ∩ B).",
+      "ejemplo": "En una tirada de dado, 'sacar 2' y 'sacar 5' son mutuamente excluyentes."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Repaso Integrador y Problemas Aplicados del Ciclo Superior",
+    "categoria": "Optimización y Tasas de Cambio",
+    "dificultad": "Difícil",
+    "pregunta": "Un fabricante vende q unidades de un producto con función de ingreso I(q) = 80q - 0,5q^2 y función de costo total C(q) = 20q + 300. ¿Cuál es la función de beneficio B(q) y qué cantidad q maximiza el beneficio?",
+    "opciones": [
+      "B(q) = -0,5q^2 + 60q - 300, y el beneficio máximo se alcanza en q = 60 unidades (B(60) = 1.500)",
+      "B(q) = 0,5q^2 + 100q + 300, y el máximo se alcanza en q = 100",
+      "B(q) = -0,5q^2 + 80q - 300, y el máximo se alcanza en q = 80",
+      "B(q) = 60q - 300, sin máximo finito"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "B(q) = I(q) - C(q) = (80q - 0,5q^2) - (20q + 300) = -0,5q^2 + 60q - 300. Derivando: B'(q) = -q + 60 = 0 ⇒ q = 60, con B''(60) = -1 < 0.",
+    "respuesta_ampliada": {
+      "teoria": "En q = 60 se cumple además que el ingreso marginal I'(60) = 80 - 60 = 20 iguala al costo marginal C'(60) = 20.",
+      "ejemplo": "B(60) = -0,5(3600) + 60(60) - 300 = -1800 + 3600 - 300 = 1.500."
+    }
+  },
+  {
+   "id": 7,
+    "unidad": "Unidad 7: Profundización en Funciones, Límites, Derivadas e Integrales",
+    "categoria": "Funciones y Comportamiento Global",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué indica que una función f(x) sea estrictamente creciente en un intervalo abierto I?",
+    "opciones": [
+      "Que para cualesquiera x_1 < x_2 en I se cumple f(x_1) < f(x_2)",
+      "Que f(x) > 0 para todo x ∈ I",
+      "Que la gráfica de f es una recta horizontal",
+      "Que f(-x) = f(x) en todo I"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "A medida que aumenta x dentro de I, también aumenta estrictamente el valor de f(x): si x_1 < x_2 entonces f(x_1) < f(x_2).",
+    "respuesta_ampliada": {
+      "teoria": "Si f es derivable en I y f'(x) > 0 en todo I, entonces f es estrictamente creciente en I.",
+      "ejemplo": "f(x) = x^3 es estrictamente creciente en todo R."
+   }
+ }
+
+]

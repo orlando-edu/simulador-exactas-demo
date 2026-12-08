@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Introducción a la Química y la Materia",
+    "categoria": "Concepto de Química y Materia",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué propiedad fundamental define a todo aquello que se considera materia en el universo?",
+    "opciones": [
+      "Poseer masa y ocupar un lugar en el espacio.",
+      "Emitir radiación electromagnética de forma continua.",
+      "Carecer por completo de inercia y volumen propio.",
+      "Encontrarse exclusivamente en estado sólido cristalino."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Poseer masa y ocupar un lugar en el espacio.",
+    "respuesta_ampliada": {
+      "teoria": "En física y química, la materia se define como todo componente del universo que tiene masa (cantidad de sustancia) y volumen (extensión espacial), siendo perceptible directa o indirectamente por nuestros sentidos o instrumentos.",
+      "ejemplo": "El agua de un vaso, el aire dentro de un neumático y una roca son ejemplos de materia; en cambio, la luz, el calor o las ondas de radio son formas de energía."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Sistemas Materiales",
+    "categoria": "Fases y Componentes",
+    "dificultad": "Medio",
+    "pregunta": "Si un recipiente contiene agua líquida con cubitos de hielo flotando en su interior, ¿cuántas fases y cuántos componentes químicos forman este sistema material?",
+    "opciones": [
+      "Una fase y dos componentes.",
+      "Dos fases y dos componentes.",
+      "Dos fases y un solo componente químico.",
+      "Tres fases y un solo componente."
+    ],
+    "correcta": 2,
+    "respuesta_resumida": "Dos fases y un solo componente químico.",
+    "respuesta_ampliada": {
+      "teoria": "Las fases son las porciones físicas diferenciadas (agua sólida y agua líquida, es decir, 2 fases). Sin embargo, químicamente ambas están constituidas por la misma y única sustancia pura: el agua ($H_2O$, 1 solo componente).",
+      "ejemplo": "El hielo y el agua líquida coexisten físicamente separados, pero su naturaleza atómica es exactamente la misma."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Sustancias Puras y Soluciones",
+    "categoria": "Sustancias Puras y Compuestos",
+    "dificultad": "Difícil",
+    "pregunta": "¿Qué fenómeno explica que un mismo elemento químico puro (como el carbono) pueda presentarse en la naturaleza bajo estructuras cristalinas diferentes (como grafito y diamante)?",
+    "opciones": [
+      "Isomería estructural orgánica.",
+      "Alotropía.",
+      "Radioactividad natural.",
+      "Ionización electrolítica."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Alotropía.",
+    "respuesta_ampliada": {
+      "teoria": "La alotropía es la propiedad de algunos elementos químicos simples de existir en dos o más formas moleculares o estructurales diferentes bajo las mismas condiciones físicas.",
+      "ejemplo": "El grafito (blando y conductor) y el diamante (extremadamente duro) son formas alotrópicas del carbono puro."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Estructura Atómica y Tabla Periódica",
+    "categoria": "Enlace y Estabilidad",
+    "dificultad": "Medio",
+    "pregunta": "¿En qué consiste la regla del octeto formulada por Gilbert Lewis para explicar la estabilidad química de los átomos?",
+    "opciones": [
+      "La tendencia de los átomos a ganar, perder o compartir electrones para alcanzar una configuración electrónica externa de 8 electrones, similar a un gas noble.",
+      "La obligación de poseer exactamente 8 protones en el núcleo atómico.",
+      "La formación obligatoria de enlaces con un máximo de 8 átomos diferentes.",
+      "La repulsión absoluta entre electrones de distintos niveles."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La tendencia de los átomos a ganar, perder o compartir electrones para alcanzar una configuración electrónica externa de 8 electrones, similar a un gas noble.",
+    "respuesta_ampliada": {
+      "teoria": "Los gases nobles poseen una capa de valencia completa con 8 electrones (excepto el helio con 2), lo que les otorga una gran estabilidad energética. Los demás átomos reaccionan para imitar esta estructura.",
+      "ejemplo": "El átomo de cloro (con 7 electrones de valencia) gana un electrón para completar su octeto y estabilizarse."
+    }
+  }
+]

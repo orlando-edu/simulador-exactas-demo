@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Magnitudes Físicas y Sistema Internacional",
+    "categoria": "Concepto de Magnitud Físicas",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué es una magnitud física en las ciencias naturales?",
+    "opciones": [
+      "Toda propiedad de un cuerpo o sistema que se puede medir cuantitativamente.",
+      "El valor numérico absoluto asignado a una cualidad estética.",
+      "Una propiedad puramente cualitativa como el sabor o la belleza.",
+      "El instrumento utilizado para tomar mediciones en el laboratorio."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Es toda propiedad que se puede medir cuantitativamente.",
+    "respuesta_ampliada": {
+      "teoria": "Las magnitudes físicas son cualidades o propiedades de los sistemas materiales que pueden ser expresadas mediante un número y una unidad de medida.",
+      "ejemplo": "La masa (kg), la longitud (m) y la temperatura (K) son magnitudes físicas."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Introducción al Movimiento (Cinemática)",
+    "categoria": "Conversión km/h a m/s",
+    "dificultad": "Medio",
+    "pregunta": "¿A cuántos m/s equivale una velocidad de 72 km/h?",
+    "opciones": [
+      "20 m/s",
+      "10 m/s",
+      "36 m/s",
+      "259,2 m/s"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Equivale a 20 m/s.",
+    "respuesta_ampliada": {
+      "teoria": "Para pasar de km/h a m/s se divide por 3,6 (o se multiplica por 1000/3600).",
+      "ejemplo": "72 km/h / 3,6 = 20 m/s."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Materia y sus Propiedades",
+    "categoria": "Cálculo de Densidad",
+    "dificultad": "Medio",
+    "pregunta": "Un bloque de material tiene una masa de 240 gramos y ocupa un volumen de 30 cm³. ¿Cuál es su densidad?",
+    "opciones": [
+      "8 g/cm³",
+      "7200 g/cm³",
+      "0,125 g/cm³",
+      "80 g/cm³"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La densidad del bloque es 8 g/cm³.",
+    "respuesta_ampliada": {
+      "teoria": "La densidad (δ) es la relación entre la masa (m) de un cuerpo y el volumen (V) que ocupa: δ = m / V.",
+      "ejemplo": "δ = 240 g / 30 cm³ = 8 g/cm³."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Fuerzas y Principios de la Dinámica",
+    "categoria": "Primera Ley de Newton (Inercia)",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué establece la Primera Ley de Newton o Principio de Inercia?",
+    "opciones": [
+      "Todo cuerpo permanece en reposo o MRU a menos que una fuerza neta externa actúe sobre él.",
+      "A toda fuerza de acción se le opone siempre una fuerza de reacción de igual módulo y sentido opuesto.",
+      "La fuerza aplicada a un cuerpo es directamente proporcional al producto de su masa por su velocidad.",
+      "Todos los cuerpos caen en el vacío con aceleración inversamente proporcional a su peso."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Un cuerpo mantiene su reposo o MRU si la fuerza neta sobre él es cero.",
+    "respuesta_ampliada": {
+      "teoria": "La inercia es la tendencia natural de un cuerpo a resistirse a cambiar su estado de movimiento.",
+      "ejemplo": "Cuando un autobús frena de golpe, los pasajeros tienden a irse hacia adelante por inercia."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5: Trabajo y Energía",
+    "categoria": "Teorema del Trabajo y la Energía",
+    "dificultad": "Difícil",
+    "pregunta": "¿Qué establece el teorema del trabajo y la energía cinética?",
+    "opciones": [
+      "Que el trabajo total realizado sobre un cuerpo es igual a la variación de su energía cinética.",
+      "Que el trabajo es siempre igual a cero en sistemas conservativos.",
+      "Que la energía potencial nunca cambia.",
+      "Que la potencia se duplica al frenar."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "El trabajo total es igual al cambio de energía cinética (W_total = ΔEk).",
+    "respuesta_ampliada": {
+      "teoria": "Fundamental en dinámica y conservación.",
+      "ejemplo": "Ejemplo aplicativo para teorema del trabajo y la energía."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Termodinámica y Calor",
+    "categoria": "Primer Principio de la Termodinámica",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué establece el Primer Principio de la Termodinámica (Conservación de la Energía)?",
+    "opciones": [
+      "La variación de la energía interna de un sistema es igual al calor sumado al sistema menos el trabajo realizado por este (ΔU = Q - W).",
+      "El calor siempre fluye de forma espontánea desde los cuerpos fríos hacia los calientes.",
+      "Es imposible construir una máquina térmica cuyo único resultado sea convertir calor íntegramente en trabajo.",
+      "La entropía del universo tiende a disminuir en procesos irreversibles."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "ΔU = Q - W, representando la conservación de la energía en sistemas termodinámicos.",
+    "respuesta_ampliada": {
+      "teoria": "La energía interna de un sistema aumenta si se le suministra calor o si se realiza trabajo sobre él.",
+      "ejemplo": "Al inflar rápidamente una bicicleta con un inflador, este se calienta debido al trabajo realizado sobre el gas."
+    }
+  },
+  {
+    "id": 7,
+    "unidad": "Unidad 7: Fenómenos Ondulatorios y Sonido",
+    "categoria": "Fenómeno de Reflexión",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué fenómeno ondulatorio ocurre cuando el sonido rebota en un obstáculo rígido y regresa al emisor (eco)?",
+    "opciones": [
+      "Reflexión",
+      "Refracción",
+      "Difracción",
+      "Interferencia"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Ocurre la reflexión.",
+    "respuesta_ampliada": {
+      "teoria": "El eco es la percepción del sonido reflejado cuando el retardo es suficiente para distinguirlo del sonido directo.",
+      "ejemplo": "Ejemplo aplicativo para fenómeno de reflexión."
+    }
+  },
+  {
+    "id": 8,
+    "unidad": "Unidad 8: Luz y Óptica Geométrica",
+    "categoria": "Lentes Convergentes",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué efecto produce una lente convergente (biconvexa) sobre un haz de rayos paralelos de luz?",
+    "opciones": [
+      "Concentra los rayos reflejados o refractados en un punto focal.",
+      "Dispersa los rayos alejándolos del eje principal.",
+      "Absorbe completamente la luz refractada.",
+      "Invierte la frecuencia de la onda luminosa."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Concentra los rayos en un punto focal.",
+    "respuesta_ampliada": {
+      "teoria": "Las lentes biconvexas hacen converger los rayos hacia el foco principal.",
+      "ejemplo": "Ejemplo aplicativo para lentes convergentes."
+    }
+  },
+  {
+    "id": 9,
+    "unidad": "Unidad 9: Electrostática",
+    "categoria": "Ley de Coulomb",
+    "dificultad": "Medio",
+    "pregunta": "Según la Ley de Coulomb, ¿cómo varía la fuerza eléctrica entre dos cargas puntuales si la distancia entre ellas se duplica?",
+    "opciones": [
+      "Disminuye a la cuarta parte (se divide por 4)",
+      "Se reduce a la mitad",
+      "Se duplica",
+      "Se cuadruplica"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Disminuye a la cuarta parte.",
+    "respuesta_ampliada": {
+      "teoria": "La fuerza es inversamente proporcional al cuadrado de la distancia (F ∝ 1/d²).",
+      "ejemplo": "Ejemplo aplicativo para ley de coulomb."
+    }
+  },
+  {
+    "id": 10,
+    "unidad": "Unidad 10: Circuitos Eléctricos",
+    "categoria": "Potencia",
+    "dificultad": "Medio",
+    "pregunta": "¿Cuál es la potencia eléctrica consumida por un artefacto conectado a una red de 220 Volts por el cual circula una corriente de 2 Amperes?",
+    "opciones": [
+      "440 Watts",
+      "110 Watts",
+      "222 Watts",
+      "44 Watts"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La potencia consumida es de 440 Watts.",
+    "respuesta_ampliada": {
+      "teoria": "La potencia eléctrica en corriente continua o eficaz se calcula como el producto del voltaje por la intensidad: P = V * I.",
+      "ejemplo": "P = 220 V * 2 A = 440 W."
+    }
+  },
+ {
+    "id": 11,
+    "unidad": "Unidad 11: Electromagnetismo Avanzado",
+    "categoria": "Fuerza de Lorentz",
+    "dificultad": "Difícil",
+    "pregunta": "¿Qué expresión matemática calcula la fuerza total (Fuerza de Lorentz) que actúa sobre una carga q que se mueve con velocidad v en presencia de un campo eléctrico E y un campo magnético B?",
+    "opciones": [
+      "F = q * (E + v × B)",
+      "F = q * (E - v * B)",
+      "F = q * E * v * B",
+      "F = m * (E + B)"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La fuerza es F = q * (E + v × B).",
+    "respuesta_ampliada": {
+      "teoria": "Combina la fuerza eléctrica Fe = q*E (en la dirección de E) y la fuerza magnética Fm = q*(v × B) (perpendicular a v y a B).",
+      "ejemplo": "Determina la trayectoria de partículas cargadas en tubos de rayos catódicos o aceleradores."
+    }
+  },
+  {
+    "id": 12,
+    "unidad": "Unidad 12: Introducción a la Física Moderna",
+    "categoria": "Energía del Fotón",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cómo se calcula la energía E de un cuantos de luz (fotón) en función de su frecuencia f según la hipótesis de Max Planck?",
+    "opciones": [
+      "E = h · f",
+      "E = h / f",
+      "E = h · c · f",
+      "E = 1/2 · h · f²"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "E = h · f.",
+    "respuesta_ampliada": {
+      "teoria": "Donde h es la constante de Planck (h ≈ 6,626 × 10⁻³⁴ J·s). La energía de cada fotón es directamente proporcional a la frecuencia de la onda electromagnética.",
+      "ejemplo": "Un fotón de luz ultravioleta tiene más energía que uno de luz roja porque su frecuencia es mayor."
+    }
+  }
+]

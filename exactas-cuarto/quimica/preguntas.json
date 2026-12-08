@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Uniones Químicas, Geometría Molecular y Fuerzas Intermoleculares",
+    "categoria": "Enlace Iónico y Red Cristalina",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué transferencia electrónica caracteriza típicamente la formación de un enlace iónico entre un metal alcalino y un halógeno?",
+    "opciones": [
+      "Transferencia de un electrón desde el átomo metálico hacia el átomo halógeno, formando cationes y aniones",
+      "Compartición equitativa de un par de electrones entre ambos átomos en un orbital molecular enlazante",
+      "Deslocalización de electrones de valencia sobre una red tridimensional de núcleos metálicos fijos",
+      "Transferencia de electrones desde el halógeno hacia el metal debido a su mayor radio atómico"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "El enlace iónico surge por transferencia electrónica desde un elemento poco electronegativo (metal) hacia uno muy electronegativo (no metal), generando iones de cargas opuestas.",
+    "respuesta_ampliada": {
+      "teoria": "Cuando la diferencia de electronegatividad es elevada, el metal cede electrones de valencia para alcanzar configuración de gas noble y el no metal los capta, estabilizándose por atracción electrostática en una red cristalina.",
+      "ejemplo": "En NaCl, el átomo de Na (3s^1) cede su electrón al Cl (3s^2 3p^5), originando iones Na^+ y Cl^-."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Leyes Ponderales, Mol, Masa Molar y Estequiometría",
+    "categoria": "Reactivo Limitante y Reactivo en Exceso",
+    "dificultad": "Medio",
+    "pregunta": "En la reacción N_2(g) + 3 H_2(g) -> 2 NH_3(g), se mezclan 2,0 moles de N_2 y 3,0 moles de H_2. ¿Cuánto H_2 queda sin reaccionar al completarse la reacción?",
+    "opciones": [
+      "0 moles de H_2 (el H_2 es el reactivo limitante y se consume por completo)",
+      "1,0 mol de H_2",
+      "2,0 moles de H_2",
+      "0,5 moles de H_2"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Para consumir 2,0 moles de N_2 se necesitarían 6,0 moles de H_2; como solo hay 3,0 moles de H_2, este es el reactivo limitante y se agota totalmente (sobra 1,0 mol de N_2).",
+    "respuesta_ampliada": {
+      "teoria": "3,0 moles de H_2 reaccionan con 1,0 mol de N_2 (3,0 × 1/3 = 1,0 mol N_2) produciendo 2,0 moles de NH_3; el H_2 queda en 0 moles.",
+      "ejemplo": "Reactivo limitante: H_2 (0 mol sobrantes); reactivo en exceso: N_2 (1,0 mol sobrante)."
+    }
+  },
+   {
+    "id": 3,
+    "unidad": "Unidad 3: Estados de Agregación y Teoría Cinético-Molecular / Gases",
+    "categoria": "Mezclas Gaseosas y Ley de Dalton",
+    "dificultad": "Difícil",
+    "pregunta": "En un tanque rígido a temperatura constante se mezclan 1,0 mol de He, 2,0 moles de Ne y 2,0 moles de Ar. Si la presión parcial del He es 0,80 atm, ¿cuál es la presión total de la mezcla?",
+    "opciones": [
+      "4,0 atm",
+      "1,6 atm",
+      "2,4 atm",
+      "5,0 atm"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "El total de moles es 1,0 + 2,0 + 2,0 = 5,0 mol; la fracción molar de He es 1,0 / 5,0 = 0,20. Como P_{He} = 0,20 · P_{total} = 0,80 atm, P_{total} = 0,80 / 0,20 = 4,0 atm.",
+    "respuesta_ampliada": {
+      "teoria": "P_{total} = P_i / x_i; con x_{He} = 0,20 y P_{He} = 0,80 atm se obtiene P_{total} = 4,0 atm.",
+      "ejemplo": "P_{He} = 0,80 atm, P_{Ne} = 1,60 atm, P_{Ar} = 1,60 atm -> P_{total} = 4,00 atm."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Disoluciones Químicas y Unidades de Concentración",
+    "categoria": "Concentración Porcentual (% m/m, % m/v, % v/v)",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué indica una etiqueta de alcohol medicinal que dice '70% v/v'?",
+    "opciones": [
+      "Que hay 70 mL de etanol puro por cada 100 mL de disolución total",
+      "Que hay 70 g de etanol por cada 100 kg de agua",
+      "Que hay 70 moles de etanol por cada litro de agua",
+      "Que el alcohol es 100% puro sin agua"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "El porcentaje volumen en volumen (% v/v) expresa los mililitros de soluto líquido contenidos en 100 mL de disolución.",
+    "respuesta_ampliada": {
+      "teoria": "% v/v = (V_{soluto} / V_{disolución}) × 100%, utilizado habitualmente cuando tanto el soluto como el disolvente son líquidos.",
+      "ejemplo": "En 500 mL de alcohol al 70% v/v hay 350 mL de etanol."
+    }
+  },
+   {
+    "id": 5,
+    "unidad": "Unidad 5: Termoquímica, Cinética Química y Equilibrio Químico",
+    "categoria": "Calorimetría y Capacidad Calorífica Específica",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué cantidad de calor (q) se requiere para elevar la temperatura de 200 g de agua líquida desde 20,0 °C hasta 50,0 °C, usando calor específico aproximado c = 4,184 J/(g·°C)?",
+    "opciones": [
+      "25104 J (aproximadamente 25,1 kJ)",
+      "1255 J",
+      "2510 J",
+      "83680 J"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "q = m · c · ΔT = 200 g × 4,184 J/(g·°C) × (50,0 - 20,0) °C = 200 × 4,184 × 30,0 = 25104 J ≈ 25,1 kJ.",
+    "respuesta_ampliada": {
+      "teoria": "El calor sensible absorbido o cedido sin cambio de fase es q = m · c · ΔT, donde ΔT = T_{final} - T_{inicial}.",
+      "ejemplo": "ΔT = 30,0 °C -> q = 6000 × 4,184 = 25104 J = 25,104 kJ."
+    }
+  }
+]

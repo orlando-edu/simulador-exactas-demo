@@ -1,0 +1,97 @@
+[
+    {
+        "id": 1,
+        "unidad": "Unidad 1: Estructura Atómica Avanzada y Tabla Periódica",
+        "categoria": "Números Cuánticos",
+        "dificultad": "Fácil",
+        "pregunta": "Pregunta de profundización N° 1 sobre estructura atómica avanzada, orbitales y periodicidad de 3.º año.",
+        "opciones": [
+            "Opción correcta basada en mecánica cuántica y periodicidad",
+            "Opción incorrecta por regla cuántica",
+            "Opción incorrecta por tendencia periódica",
+            "Opción incorrecta por configuración"
+        ],
+        "correcta": 0,
+        "respuesta_resumida": "Resumen conceptual riguroso para el ítem 1 de la Unidad 1.",
+        "respuesta_ampliada": {
+            "teoria": "Aplicación de modelos cuánticos modernos y tendencias periódicas avanzadas.",
+            "ejemplo": "Cálculo o análisis de números cuánticos y propiedades atómicas."
+        }
+    },
+    {
+        "id": 2,
+        "unidad": "Unidad 2: Soluciones y Propiedades Coligativas",
+        "categoria": "Concentración Química (Molaridad)",
+        "dificultad": "Medio",
+        "pregunta": "Pregunta N° 68 sobre concentraciones, disoluciones y propiedades coligativas de 3.º año.",
+        "opciones": [
+            "Opción correcta calculada mediante relaciones de concentración",
+            "Opción incorrecta por relación soluto-disolvente",
+            "Opción incorrecta por unidades de masa o volumen",
+            "Opción incorrecta por efectos coligativos"
+        ],
+        "correcta": 0,
+        "respuesta_resumida": "Resumen analítico para el ítem 68 de la Unidad 2.",
+        "respuesta_ampliada": {
+            "teoria": "Cálculos estequiométricos de soluciones y comportamiento coligativo.",
+            "ejemplo": "Resolución de Molaridad, Molalidad y descenso crioscópico."
+        }
+    },
+    {
+        "id": 3,
+        "unidad": "Unidad 3: Termoquímica y Cinética Química",
+        "categoria": "Teoría de Colisiones",
+        "dificultad": "Difícil",
+        "pregunta": "Pregunta N° 126 sobre termodinámica, entalpía, ley de Hess y velocidad de reacción de 3.º año.",
+        "opciones": [
+            "Opción correcta basada en conservación de energía y cinética",
+            "Opción incorrecta por signo de entalpía",
+            "Opción incorrecta por teoría de colisiones",
+            "Opción incorrecta por efecto catalítico"
+        ],
+        "correcta": 0,
+        "respuesta_resumida": "Resumen termodinámico y cinético para el ítem 126 de la Unidad 3.",
+        "respuesta_ampliada": {
+            "teoria": "Análisis de intercambios energéticos y velocidad molecular efectiva.",
+            "ejemplo": "Aplicación de la Ley de Hess y factores de velocidad de reacción."
+        }
+    },
+    {
+        "id": 4,
+        "unidad": "Unidad 4: Equilibrio Químico y Equilibrios Iónicos",
+        "categoria": "Autoionización y pH",
+        "dificultad": "Fácil",
+        "pregunta": "Pregunta N° 190 sobre constantes de equilibrio, Le Chatelier y sistemas buffer de 3.º año.",
+        "opciones": [
+            "Opción correcta basada en ley de acción de masas y Le Chatelier",
+            "Opción incorrecta por expresión de constante",
+            "Opción incorrecta por desplazamiento de equilibrio",
+            "Opción incorrecta por cálculo de pH débil"
+        ],
+        "correcta": 0,
+        "respuesta_resumida": "Resumen de equilibrio para el ítem 190 de la Unidad 4.",
+        "respuesta_ampliada": {
+            "teoria": "Principios dinámicos del equilibrio químico y soluciones reguladoras.",
+            "ejemplo": "Cálculo de Kc, Kp y perturbaciones según Le Chatelier."
+        }
+    },
+    {
+        "id": 5,
+        "unidad": "Unidad 5: Electroquímica y Procesos Redox",
+        "categoria": "Estados de Oxidación",
+        "dificultad": "Medio",
+        "pregunta": "Pregunta N° 257 sobre celdas galvánicas, potenciales de reducción y electrolisis de 3.º año.",
+        "opciones": [
+            "Opción correcta basada en potenciales estándar y redox",
+            "Opción incorrecta por balanceo iónico",
+            "Opción incorrecta por sentido de corriente",
+            "Opción incorrecta por leyes de Faraday"
+        ],
+        "correcta": 0,
+        "respuesta_resumida": "Resumen electroquímico para el ítem 257 de la Unidad 5.",
+        "respuesta_ampliada": {
+            "teoria": "Flujo de electrones, reacciones de óxido-reducción y celdas electroquímicas.",
+            "ejemplo": "Cálculo de fuerza electromotriz (FEM) y celdas galvánicas."
+        }
+    }
+]

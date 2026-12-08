@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#002B66">
+    <title>EXACTAS - Simulador de Exámenes (1º a 6º Año)</title>
+
+    <link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#002B66">
+
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --header-bg: #1e293b;
+            --text-light: #f8fafc;
+            --text-muted: #94a3b8;
+            --color-mate: #3b82f6;
+            --color-fisica: #10b981;
+            --color-quimica: #8b5cf6;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+.demo-ribbon { background: linear-gradient(90deg, #b45309, #d97706, #b45309); color: #fff; text-align: center; font-size: 0.8rem; font-weight: 700; padding: 6px; }
+
+        header {
+            background-color: var(--header-bg);
+            padding: 0 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid #334155;
+            min-height: 60px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            z-index: 10;
+            gap: 10px;
+        }
+
+        .brand-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700;
+            font-size: 1.15rem;
+            letter-spacing: 0.5px;
+        }
+
+        /* Selector de Año (1° a 6°) */
+        .select-anio {
+            background-color: #0f172a;
+            color: #38bdf8;
+            border: 1px solid #38bdf8;
+            border-radius: 8px;
+            padding: 5px 10px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+        }
+
+        .select-anio optgroup {
+            background-color: #1e293b;
+            color: #94a3b8;
+            font-style: normal;
+        }
+
+        .select-anio option {
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+
+        .acciones-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-instalar {
+            background-color: #4d47f0;
+            border: 2px solid #ffcc00;
+            border-radius: 50px;
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 11px;
+            padding: 5px 12px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .btn-licencia {
+            background-color: #0284c7;
+            border: 1px solid #38bdf8;
+            border-radius: 50px;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 11px;
+            padding: 6px 12px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-licencia.activa {
+            background-color: #059669;
+            border-color: #34d399;
+        }
+
+        .tabs {
+            display: flex;
+            height: 60px;
+            gap: 4px;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 0 18px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            border-bottom: 3px solid transparent;
+            transition: all 0.2s ease;
+        }
+
+        .tab-btn:hover {
+            color: var(--text-light);
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        .tab-btn.active[data-subject="mate"] {
+            color: var(--text-light);
+            border-bottom-color: var(--color-mate);
+            background: linear-gradient(to top, rgba(59, 130, 246, 0.15), transparent);
+        }
+
+        .tab-btn.active[data-subject="fisica"] {
+            color: var(--text-light);
+            border-bottom-color: var(--color-fisica);
+            background: linear-gradient(to top, rgba(16, 185, 129, 0.15), transparent);
+        }
+
+        .tab-btn.active[data-subject="quimica"] {
+            color: var(--text-light);
+            border-bottom-color: var(--color-quimica);
+            background: linear-gradient(to top, rgba(139, 92, 246, 0.15), transparent);
+        }
+
+        main {
+            flex: 1;
+            position: relative;
+            background-color: #ffffff;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+
+        @keyframes girarLoader {
+            to { transform: rotate(360deg); }
+        }
+
+        @media (max-width: 820px) {
+            header {
+                flex-wrap: wrap;
+                height: auto;
+                padding: 10px 12px 0 12px;
+            }
+            .brand-group {
+                flex: 1;
+            }
+            .tabs {
+                width: 100%;
+                height: 46px;
+                justify-content: space-around;
+                border-top: 1px solid #334155;
+            }
+            .tab-btn {
+                padding: 8px 6px;
+                flex: 1;
+                justify-content: center;
+                font-size: 0.85rem;
+            }
+        }
+ /* Reset básico y tipografía */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    /* Fondo de ejemplo de la página */
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #aec4e0 0%, #dce6f2 100%);
+    }
+
+   /* Botón circular compacto (?) */
+    .help-fab {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: #ffffff;
+      color: #1d72f3;
+      border: 1px solid #dbeafe;
+      font-size: 18px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14);
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      z-index: 9990;
+    }
+
+    .help-fab:hover {
+      transform: translateY(-2px) scale(1.04);
+      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.18);
+    }
+
+    /* Overlay del modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(15, 23, 42, 0.35);
+      backdrop-filter: blur(3px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0.25s ease;
+      z-index: 9999;
+    }
+
+    .modal-overlay.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    /* Tarjeta */
+    .modal-card {
+      position: relative;
+      background: #ffffff;
+      width: 100%;
+      max-width: 460px;
+      border-radius: 20px;
+      padding: 36px 36px 28px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+      transform: translateY(10px) scale(0.98);
+      transition: transform 0.25s ease;
+    }
+
+    .modal-overlay.is-open .modal-card {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 20px;
+      background: none;
+      border: none;
+      font-size: 22px;
+      color: #9ca3af;
+      cursor: pointer;
+      line-height: 1;
+      padding: 4px;
+    }
+
+    .modal-close:hover {
+      color: #374151;
+    }
+
+    /* Diapositivas (Slides) */
+    .modal-slide {
+      display: none;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .modal-slide.is-active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateX(6px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .modal-header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .modal-icon {
+      width: 48px;
+      height: 48px;
+      background-color: #e8f1ff;
+      color: #1d72f3;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .modal-subtitle {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #7b8494;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .modal-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .slide-description {
+      text-align: center;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #4b5563;
+      margin-bottom: 24px;
+    }
+
+    .modal-steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .modal-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #4b5563;
+    }
+
+    .step-number {
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      background-color: #e8f1ff;
+      color: #1d72f3;
+      font-size: 12px;
+      font-weight: 700;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    /* Indicadores de puntos */
+    .slide-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #dbeafe;
+      border: none;
+      cursor: pointer;
+      transition: width 0.2s ease, background-color 0.2s ease;
+    }
+
+    .dot.is-active {
+      width: 20px;
+      border-radius: 4px;
+      background-color: #1d72f3;
+    }
+
+    /* Footer */
+    .modal-footer {
+      border-top: 1px solid #f1f5f9;
+      padding-top: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .checkbox-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: #6b7280;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checkbox-label input[type="checkbox"] {
+      width: 15px;
+      height: 15px;
+      accent-color: #1d72f3;
+      cursor: pointer;
+    }
+
+    .footer-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: #6b7280;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 9px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background-color: #f9fafb;
+      color: #111827;
+    }
+
+    .btn-primary {
+      background-color: #1d72f3;
+      color: #ffffff;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 20px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .btn-primary:hover {
+      background-color: #155ec9;
+    }
+
+    </style>
+</head>
+<body>
+<div class="demo-ribbon">✨ VERSIÓN DEMO INTERACTIVA • Secundaria 1º a 6º Año</div>
+
+   <!-- Botón circular compacto -->
+  <button type="button" id="openHelpBtn" class="help-fab" title="Guía rápida" aria-label="Abrir guía rápida">?</button>
+    <header>
+        <div class="brand-group">
+            <div class="brand">
+                <span>⚛️ EXACTAS</span>
+            </div>
+            <!-- Selector Unificado de 1° a 6° Año -->
+            <select id="selector-anio" class="select-anio" onchange="cambiarAnio(this.value)">
+                <optgroup label="Ciclo Básico">
+                    <option value="exactas-primero">1º Año</option>
+                    <option value="exactas-segundo">2º Año</option>
+                    <option value="exactas-tercero">3º Año</option>
+                </optgroup>
+                <optgroup label="Ciclo Superior">
+                    <option value="exactas-cuarto">4º Año</option>
+                    <option value="exactas-quinto">5º Año</option>
+                    <option value="exactas-sexto">6º Año</option>
+                </optgroup>
+            </select>
+        </div>
+
+        <div class="acciones-header">
+            <button id="btnInstalarPWA" class="btn-instalar" style="display: none;">📲 Instalar App</button>
+            <button id="btnEstadoLicencia" class="btn-licencia" onclick="abrirModalDesbloqueo()">🔓 Pase / Código</button>
+        </div>
+
+        <nav class="tabs">
+            <button class="tab-btn active" data-subject="mate" onclick="seleccionarMateria('mate')">
+                📐 Matemáticas
+            </button>
+            <button class="tab-btn" data-subject="fisica" onclick="seleccionarMateria('fisica')">
+                🚀 Física
+            </button>
+            <button class="tab-btn" data-subject="quimica" onclick="seleccionarMateria('quimica')">
+                🧪 Química
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <div id="loader-materia" style="display: flex; position: absolute; inset: 0; background: #0f172a; color: #f8fafc; flex-direction: column; align-items: center; justify-content: center; z-index: 50; gap: 12px;">
+            <div style="width: 42px; height: 42px; border: 4px solid #334155; border-top-color: #6366f1; border-radius: 50%; animation: girarLoader 0.8s linear infinite;"></div>
+            <p id="loader-texto" style="font-size: 1.1rem; font-weight: 600;">Cargando simulador...</p>
+            <span style="font-size: 0.85rem; color: #94a3b8;">Preparando contenido interactivo</span>
+        </div>
+
+        <!-- Quitamos el src fijo aquí para que JavaScript cargue la ruta exacta sin duplicar peticiones -->
+        <iframe id="frame-mate" class="subject-frame" title="Matemáticas"></iframe>
+        <iframe id="frame-fisica" class="subject-frame" style="display: none;" title="Física"></iframe>
+        <iframe id="frame-quimica" class="subject-frame" style="display: none;" title="Química"></iframe>
+    </main>
+
+<!-- Modal -->
+  <div id="welcomeModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalX" aria-label="Cerrar">&times;</button>
+
+      <!-- Diapositiva 1 -->
+      <div class="modal-slide is-active" data-slide="0">
+        <div class="modal-header">
+          <div class="modal-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+          </div>
+          <span class="modal-subtitle">PASO 1 DE 2 • GUÍA RÁPIDA</span>
+          <h2 class="modal-title">¿Cómo usar la aplicación?</h2>
+        </div>
+        <ol class="modal-steps">
+          <li class="modal-step">
+            <span class="step-number">1</span>
+            <div><strong>Explorá las opciones:</strong> Seleccioná el Módulo de práctica.</div>
+          </li>
+          <li class="modal-step">
+            <span class="step-number">2</span>
+            <div><strong>Dificultad:</strong> Seleccioná nivel de dificultad.</div>
+          </li>
+          <li class="modal-step">
+            <span class="step-number">3</span>
+            <div><strong>Evaluar y Repasar:</strong> Usá los botones inferiores para repasar y finalizar examen.</div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Diapositiva 2 -->
+      <div class="modal-slide" data-slide="1">
+        <div class="modal-header">
+          <div class="modal-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+              <path d="M2 17l10 5 10-5"></path>
+              <path d="M2 12l10 5 10-5"></path>
+            </svg>
+          </div>
+          <span class="modal-subtitle">PASO 2 DE 2 • INFORMACIÓN</span>
+          <h2 class="modal-title">Datos y Compilación</h2>
+        </div>
+        <p class="slide-description">
+          Aplican las advertencias globales de plataformas IA.
+IA - puede cometer errores.
+        </p>
+      </div>
+
+      <!-- Puntos de navegación -->
+      <div class="slide-dots" id="slideDots">
+        <button type="button" class="dot is-active" data-index="0" aria-label="Ir al paso 1"></button>
+        <button type="button" class="dot" data-index="1" aria-label="Ir al paso 2"></button>
+      </div>
+
+      <!-- Pie del modal -->
+      <div class="modal-footer">
+        <label class="checkbox-label">
+          <input type="checkbox" id="dontShowAgain">
+          No volver a mostrar
+        </label>
+        <div class="footer-actions">
+          <button type="button" class="btn-secondary" id="prevSlideBtn" style="display: none;">Anterior</button>
+          <button type="button" class="btn-primary" id="nextSlideBtn">Siguiente</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!-- Scripts de Licencia y Lógica de Navegación -->
+    
+    <script>
+        // Si quieres que SIEMPRE arranque en 1º Año (ignorando visitas anteriores), deja solo:
+        // let anioActual = 'exactas-primero';
+        let anioActual = localStorage.getItem('exactas_anio_preferido') || 'exactas-primero';
+        
+        // Validación de seguridad por si quedó guardado un valor viejo ("1-anio") en el navegador
+        const carpetasValidas = ['exactas-primero', 'exactas-segundo', 'exactas-tercero', 'exactas-cuarto', 'exactas-quinto', 'exactas-sexto'];
+        if (!carpetasValidas.includes(anioActual)) {
+            anioActual = 'exactas-primero';
+        }
+
+        let materiaActual = 'mate';
+        const rutasMateria = {
+            mate: 'matematicas/index.html',
+            fisica: 'fisica/index.html',
+            quimica: 'quimica/index.html'
+        };
+
+        // Inicializar al abrir la app
+        window.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('selector-anio').value = anioActual;
+            cargarIframeMateria(materiaActual);
+            actualizarBotonLicencia();
+        });
+
+        function cambiarAnio(nuevoAnio) {
+            anioActual = nuevoAnio;
+            localStorage.setItem('exactas_anio_preferido', nuevoAnio);
+            
+            // Limpiar los iframes para que carguen el nuevo año
+            ['mate', 'fisica', 'quimica'].forEach(mat => {
+                const frame = document.getElementById(`frame-${mat}`);
+                frame.removeAttribute('src');
+            });
+            cargarIframeMateria(materiaActual);
+        }
+
+        function seleccionarMateria(materia) {
+            materiaActual = materia;
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.subject === materia);
+            });
+            document.querySelectorAll('.subject-frame').forEach(frame => {
+                frame.style.display = 'none';
+            });
+            cargarIframeMateria(materia);
+        }
+
+        function cargarIframeMateria(materia) {
+            const frame = document.getElementById(`frame-${materia}`);
+            const loader = document.getElementById('loader-materia');
+            const urlDestino = `${anioActual}/${rutasMateria[materia]}`;
+            
+            frame.style.display = 'block';
+            if (!frame.getAttribute('src')) {
+                loader.style.display = 'flex';
+                frame.onload = () => { loader.style.display = 'none'; };
+                frame.src = urlDestino;
+            } else {
+                loader.style.display = 'none';
+            }
+        }
+
+        function actualizarBotonLicencia() {
+            const btn = document.getElementById('btnEstadoLicencia');
+            if (typeof tieneAccesoPremium === 'function' && tieneAccesoPremium()) {
+                btn.textContent = '✅ Acceso Activo';
+                btn.classList.add('activa');
+            }
+        }
+
+        // Registro del Service Worker Único
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('./sw.js');
+        }
+
+        let deferredPrompt;
+        const btnInstalar = document.getElementById('btnInstalarPWA');
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            btnInstalar.style.display = 'inline-flex';
+        });
+        btnInstalar.addEventListener('click', async () => {
+            if (!deferredPrompt) return;
+            deferredPrompt.prompt();
+            await deferredPrompt.userChoice;
+            deferredPrompt = null;
+            btnInstalar.style.display = 'none';
+        });
+    </script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const modal = document.getElementById("welcomeModal");
+      const openHelpBtn = document.getElementById("openHelpBtn");
+      const closeX = document.getElementById("closeModalX");
+      const dontShowCheckbox = document.getElementById("dontShowAgain");
+      const slides = document.querySelectorAll(".modal-slide");
+      const dots = document.querySelectorAll(".dot");
+      const prevBtn = document.getElementById("prevSlideBtn");
+      const nextBtn = document.getElementById("nextSlideBtn");
+// Cambiá esta clave en cada proyecto para que no choquen entre sí en el mismo dominio
+const STORAGE_KEY = "ocultarGuiaRapida_v1";
+let currentSlide = 0;
+function updateSlide(index) {
+currentSlide = index;
+slides.forEach((s, i) => s.classList.toggle("is-active", i === index));
+dots.forEach((d, i) => d.classList.toggle("is-active", i === index));
+prevBtn.style.display = index > 0 ? "inline-block" : "none";
+nextBtn.textContent = index === slides.length - 1 ? "Entendido" : "Siguiente";
+}
+function openModal() {
+updateSlide(0);
+dontShowCheckbox.checked = localStorage.getItem(STORAGE_KEY) === "true";
+modal.classList.add("is-open");
+}
+function closeModal() {
+if (dontShowCheckbox.checked) {
+localStorage.setItem(STORAGE_KEY, "true");
+} else {
+localStorage.removeItem(STORAGE_KEY);
+}
+modal.classList.remove("is-open");
+}
+if (!localStorage.getItem(STORAGE_KEY)) {
+setTimeout(openModal, 200);
+}
+prevBtn.addEventListener("click", () => {
+if (currentSlide > 0) updateSlide(currentSlide - 1);
+});
+nextBtn.addEventListener("click", () => {
+if (currentSlide < slides.length - 1) {
+updateSlide(currentSlide + 1);
+} else {
+closeModal();
+}
+});
+dots.forEach((dot) => {
+dot.addEventListener("click", () => {
+updateSlide(Number(dot.dataset.index));
+});
+});
+openHelpBtn.addEventListener("click", openModal);
+closeX.addEventListener("click", closeModal);
+modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && modal.classList.contains("is-open")) {
+          closeModal();
+        }
+      });
+    });
+  </script>
+
+   <!-- MODAL DE DESBLOQUEO UNIFICADO (DEMO Y APP COMPLETA) -->
+<div id="modal-desbloqueo" class="modal-overlay" style="display: none;">
+  <div class="modal-caja">
+    <button class="modal-cerrar" onclick="cerrarModalDesbloqueo()">✕</button>
+    
+    <div class="modal-badge">Acceso Completo • 1º a 6º Año</div>
+    <h2>Desbloqueá todos los simulacros</h2>
+    <p class="modal-subtitulo">Matemática, Física y Química sin límites y 100% sin conexión a internet.</p>
+
+    <!-- Opción 1: Pago único Mercado Pago -->
+    <div class="opcion-box destacada">
+      <h3>🎓 Pase Anual App Completa (1 Año)</h3>
+      <p>Los 6 años y las 3 materias juntos. Pago único, sin cuotas ni débitos automáticos.</p>
+      <a id="btn-mercadopago" href="https://mpago.la/2ZsvM3G" target="_blank" class="btn-mp">
+        💳 Activar Pase Completo ($24.900)
+      </a>
+    </div>
+
+    <div class="separador"><span>O si ya tenés tu clave de acceso</span></div>
+
+    <!-- Opción 2: Código de Pase Individual o Cooperadora -->
+    <div class="opcion-box">
+      <label for="input-codigo-escuela">Código de Pase o Cooperadora:</label>
+      <div class="input-grupo">
+        <input type="text" id="input-codigo-escuela" placeholder="Ej: EX26-A7K9" />
+        <button onclick="procesarCodigo()">Validar</button>
+      </div>
+      <p id="mensaje-codigo" class="mensaje-estado"></p>
+    </div>
+
+    <!-- AVISO DE NAVEGADOR Y SOPORTE WHATSAPP -->
+    <div class="soporte-box">
+      <p class="aviso-navegador">
+        📱 <strong>Importante:</strong> Activá el código en el celular y navegador (Chrome/Safari) que va a usar el alumno para estudiar.
+      </p>
+      <p class="texto-wa">
+        ¿Ya pagaste y no se activó? Escribinos por WhatsApp con tu comprobante:
+      </p>
+      <a href="https://wa.me/5493415551234?text=Hola!%20Ya%20realic%C3%A9%20el%20pago%20del%20Simulador%20de%20Exactas%20y%20te%20env%C3%ADo%20mi%20comprobante" 
+         target="_blank" 
+         class="btn-wa">
+        💬 Enviar comprobante por WhatsApp
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<style>
+  .modal-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(4px);
+    display: flex; align-items: center; justify-content: center;
+    z-index: 9999; padding: 16px; box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+    overflow-y: auto;
+  }
+  .modal-caja {
+    background: #ffffff; border-radius: 16px; max-width: 420px; width: 100%;
+    padding: 22px; position: relative; box-shadow: 0 20px 25px -5px rgba(0,0,0,0.25);
+    text-align: center; color: #1e293b; margin: auto;
+  }
+  .modal-cerrar {
+    position: absolute; top: 14px; right: 14px; background: #f1f5f9;
+    border: none; border-radius: 50%; width: 32px; height: 32px;
+    cursor: pointer; font-weight: bold; color: #64748b;
+  }
+  .modal-badge {
+    display: inline-block; background: #dbeafe; color: #1d4ed8;
+    font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 20px;
+    margin-bottom: 6px; text-transform: uppercase;
+  }
+  .modal-caja h2 { margin: 4px 0 6px; font-size: 20px; }
+  .modal-subtitulo { font-size: 13.5px; color: #475569; margin-bottom: 16px; }
+  .opcion-box {
+    background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px;
+    padding: 14px; text-align: left;
+  }
+  .opcion-box.destacada { border-color: #009ee3; background: #f0f9ff; }
+  .opcion-box h3 { margin: 0 0 4px; font-size: 15px; color: #0f172a; }
+  .opcion-box p { margin: 0 0 10px; font-size: 12.5px; color: #475569; }
+  .btn-mp {
+    display: block; text-align: center; background: #009ee3; color: #fff;
+    text-decoration: none; font-weight: 700; padding: 12px; border-radius: 8px;
+    font-size: 14px; transition: background 0.2s;
+  }
+  .btn-mp:hover { background: #0082ba; }
+  .separador {
+    margin: 12px 0; font-size: 12px; color: #94a3b8; position: relative;
+  }
+  .opcion-box label { display: block; font-size: 12.5px; font-weight: 600; margin-bottom: 6px; }
+  .input-grupo { display: flex; gap: 8px; }
+  .input-grupo input {
+    flex: 1; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px;
+    font-size: 14px; text-transform: uppercase; min-width: 0;
+  }
+  .input-grupo button {
+    background: #1e293b; color: #fff; border: none; border-radius: 8px;
+    padding: 0 14px; font-weight: 600; cursor: pointer;
+  }
+  .mensaje-estado { margin-top: 8px !important; margin-bottom: 0 !important; font-weight: 600; font-size: 12.5px; }
+  
+  /* Estilos del bloque de WhatsApp y Aviso */
+  .soporte-box {
+    margin-top: 14px; padding-top: 12px; border-top: 1px solid #e2e8f0;
+  }
+  .aviso-navegador {
+    background: #fef3c7; color: #92400e; font-size: 12px; padding: 8px 10px;
+    border-radius: 8px; margin: 0 0 10px; line-height: 1.35; text-align: left;
+  }
+  .texto-wa {
+    font-size: 12.5px; color: #475569; margin: 0 0 8px; line-height: 1.35;
+  }
+  .btn-wa {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    background: #22c55e; color: #ffffff; text-decoration: none; font-weight: 700;
+    font-size: 13px; padding: 10px 16px; border-radius: 8px; width: 100%;
+    box-shadow: 0 2px 4px rgba(34, 197, 94, 0.25); transition: background 0.2s;
+  }
+  .btn-wa:hover { background: #16a34a; }
+</style>
+
+<script>
+  function abrirModalDesbloqueo() {
+    document.getElementById('modal-desbloqueo').style.display = 'flex';
+  }
+  function cerrarModalDesbloqueo() {
+    document.getElementById('modal-desbloqueo').style.display = 'none';
+  }
+  function procesarCodigo() {
+    const input = document.getElementById('input-codigo-escuela').value;
+    const msg = document.getElementById('mensaje-codigo');
+    const resultado = canjearCodigoEscuela(input); // Función de licencias.js
+    
+    msg.textContent = resultado.mensaje;
+    msg.style.color = resultado.exito ? '#16a34a' : '#dc2626';
+    
+    if (resultado.exito) {
+      setTimeout(() => {
+        cerrarModalDesbloqueo();
+        location.reload(); // Recarga para desbloquear la interfaz
+      }, 1200);
+    }
+  }
+</script>
+
+</body>
+</html>

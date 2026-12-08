@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Magnitudes, Mediciones y Análisis Vectorial",
+    "categoria": "Magnitudes Escalares y Vectoriales",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cuál de las siguientes magnitudes físicas es de carácter estrictamente escalar?",
+    "opciones": [
+      "La fuerza.",
+      "La masa.",
+      "La velocidad.",
+      "La aceleración."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "La masa.",
+    "respuesta_ampliada": {
+      "teoria": "Una magnitud escalar queda completamente definida por un número y su unidad de medida, sin requerir dirección ni sentido.",
+      "ejemplo": "Decir que un objeto tiene una masa de $5\text{ kg}$ aporta toda la información necesaria sobre esa magnitud."
+    }
+  },  
+   {
+    "id": 2,
+    "unidad": "Unidad 2: Cinemática Rectilínea",
+    "categoria": "Conceptos Básicos y MRU",
+    "dificultad": "Medio",
+    "pregunta": "¿Cuál es la ecuación horaria de posición en función del tiempo para un MRU con posición inicial $x_0$ y velocidad constante $v$?",
+    "opciones": [
+      "$v(t) = v_0 + a \\cdot t$",
+      "$x(t) = \frac{1}{2}v \\cdot t^2$",
+      "$x(t) = x_0 + v \\cdot t + \frac{1}{2}a \\cdot t^2$",
+      "$x(t) = x_0 + v \\cdot t$"
+    ],
+    "correcta": 3,
+    "respuesta_resumida": "$x(t) = x_0 + v \\cdot t$",
+    "respuesta_ampliada": {
+      "teoria": "Como la aceleración en el MRU es cero, la posición varía linealmente con el tiempo a partir de $x_0$ según $x(t) = x_0 + v \\cdot t$.",
+      "ejemplo": "Si un ciclista parte de $x_0 = 10\text{ m}$ con velocidad constante de $5\text{ m/s}$, en $t = 4\text{ s}$ estará en $x(4) = 10 + 5(4) = 30\text{ m}$."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Cinemática en el Plano y Movimiento Circular",
+    "categoria": "Tiro Horizontal",
+    "dificultad": "Difícil",
+    "pregunta": "Un avión de rescate vuela horizontalmente a $500\text{ m}$ de altura con una rapidez constante de $72\text{ m/s}$ y suelta un paquete de provisiones ($g = 10\text{ m/s}^2$, sin roce del aire). ¿Cuál es el módulo de la velocidad del paquete justo antes de tocar el suelo?",
+    "opciones": [
+      "$100\text{ m/s}$",
+      "$172\text{ m/s}$",
+      "$72\text{ m/s}$",
+      "$\\sqrt{15184} \\approx 123{,}2\text{ m/s}$"
+    ],
+    "correcta": 3,
+    "respuesta_resumida": "$\\sqrt{15184} \\approx 123{,}2\text{ m/s}$",
+    "respuesta_ampliada": {
+      "teoria": "La componente horizontal es constante: $v_x = 72\text{ m/s}$. La vertical tras caer $500\text{ m}$ es $v_y = \\sqrt{2gh} = \\sqrt{2(10)(500)} = 100\text{ m/s}$. El módulo total es $v = \\sqrt{v_x^2 + v_y^2} = \\sqrt{72^2 + 100^2} = \\sqrt{15184} \\approx 123{,}2\text{ m/s}$.",
+      "ejemplo": "Las componentes perpendiculares de la velocidad siempre se combinan mediante el teorema de Pitágoras."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Dinámica y Leyes de Newton",
+    "categoria": "Leyes de Newton e Inercia",
+    "dificultad": "Fácil",
+    "pregunta": "¿Por qué un satélite artificial en órbita circular alrededor de la Tierra NO se mueve en línea recta?",
+    "opciones": [
+      "Porque su masa inercial es nula en el vacío.",
+      "Porque en el espacio no se cumple la Primera Ley de Newton.",
+      "Porque sus motores permanecen encendidos continuamente.",
+      "Porque actúa sobre él una fuerza neta no nula (la atracción gravitatoria terrestre) dirigida hacia el centro de la Tierra."
+    ],
+    "correcta": 3,
+    "respuesta_resumida": "Porque actúa sobre él una fuerza neta no nula (la atracción gravitatoria terrestre) dirigida hacia el centro de la Tierra.",
+    "respuesta_ampliada": {
+      "teoria": "Si no existiera la gravedad terrestre, el satélite seguiría una trayectoria rectilínea tangente por inercia; la gravedad lo desvía continuamente hacia una órbita cerrada.",
+      "ejemplo": "Isaac Newton ilustró esta idea con su famoso experimento mental del cañón disparado desde una montaña muy alta."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5: Trabajo, Potencia y Energía Mecánica",
+    "categoria": "Trabajo Mecánico",
+    "dificultad": "Medio",
+    "pregunta": "¿En qué condición una fuerza constante realiza trabajo mecánico NEGATIVO sobre un cuerpo en movimiento?",
+    "opciones": [
+      "Cuando la fuerza es perpendicular al desplazamiento ($\\theta = 90^\\circ$).",
+      "Cuando el ángulo $\\theta$ entre la fuerza y el desplazamiento está entre $90^\\circ$ y $180^\\circ$ ($\\cos\\theta < 0$), es decir, tiene componente opuesta al desplazamiento.",
+      "Cuando la fuerza tiene el mismo sentido que el desplazamiento ($\\theta = 0^\\circ$).",
+      "Únicamente cuando el cuerpo está en reposo ($d = 0$)."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Cuando el ángulo $\\theta$ entre la fuerza y el desplazamiento está entre $90^\\circ$ y $180^\\circ$ ($\\cos\\theta < 0$), es decir, tiene componente opuesta al desplazamiento.",
+    "respuesta_ampliada": {
+      "teoria": "Si $\\cos(\\theta) < 0$, el trabajo resulta negativo ($W < 0$), lo que indica que la fuerza extrae o disipa energía mecánica del cuerpo.",
+      "ejemplo": "La fuerza de rozamiento cinético al deslizar un bloque sobre una mesa forma $180^\\circ$ con el desplazamiento ($\\cos 180^\\circ = -1$) y realiza trabajo negativo."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Cantidad de Movimiento, Choques y Estática",
+    "categoria": "Cantidad de Movimiento e Impulso",
+    "dificultad": "Difícil",
+    "pregunta": "Sobre un carrito de $4\text{ kg}$ inicialmente en reposo actúa una fuerza horizontal variable en el tiempo cuya gráfica $F(t)$ es un triángulo de base $4\text{ s}$ (de $t=0$ a $t=4\text{ s}$) y altura máxima $F_{\\text{max}} = 10\text{ N}$. ¿Qué rapidez alcanza el carrito a los $4\text{ s}$?",
+    "opciones": [
+      "$5\text{ m/s}$",
+      "$10\text{ m/s}$",
+      "$20\text{ m/s}$",
+      "$2{,}5\text{ m/s}$"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "$5\text{ m/s}$",
+    "respuesta_ampliada": {
+      "teoria": "El impulso es el área del triángulo: $I = \\frac{\\text{base} \\times \\text{altura}}{2} = \\frac{4 \\times 10}{2} = 20\text{ N}\\cdot\\text{s}$. Como $I = m v_f - 0$, se obtiene $v_f = \\frac{20}{4} = 5\text{ m/s}$.",
+      "ejemplo": "El cálculo mediante áreas permite hallar la velocidad final sin conocer la forma detallada de la aceleración instante a instante."
+    }
+  },
+  {
+    "id": 7,
+    "unidad": "Unidad 7: Mecánica de Fluidos (Hidrostática e Hidrodinámica)",
+    "categoria": "Hidrostática y Fluidos",
+    "dificultad": "Medio",
+    "pregunta": "¿Cuál es la diferencia entre presión absoluta y presión manométrica?",
+    "opciones": [
+      "No existe diferencia; ambas se miden siempre en atmósferas.",
+      "La presión manométrica solo existe en los gases y la absoluta solo en los líquidos.",
+      "La presión absoluta es siempre menor que la manométrica.",
+      "La presión manométrica mide la diferencia respecto de la presión atmosférica local ($P_{\\text{mano}} = P_{\\text{abs}} - P_{\\text{atm}}$), mientras que la presión absoluta se mide respecto al vacío absoluto ($P = 0$)."
+    ],
+    "correcta": 3,
+    "respuesta_resumida": "La presión manométrica mide la diferencia respecto de la presión atmosférica local ($P_{\\text{mano}} = P_{\\text{abs}} - P_{\\text{atm}}$), mientras que la presión absoluta se mide respecto al vacío absoluto ($P = 0$).",
+    "respuesta_ampliada": {
+      "teoria": "Los manómetros de neumáticos o calderas marcan presión manométrica: cuando un neumático está desinflado a la atmósfera, su lectura manométrica es $0$, aunque su presión absoluta es $1\text{ atm}$.",
+      "ejemplo": "La presión absoluta nunca puede ser negativa ($P_{\\text{abs}} \\ge 0$)."  
+    }
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Electrodinámica y Circuitos de Corriente Continua",
+    "categoria": "Ley de Ohm y Resistencia Eléctrica",
+    "dificultad": "Fácil",
+    "pregunta": "Pregunta 1: En el contexto de Unidad 1: Electrodinámica y Circuitos de Corriente Continua, enfocada en el análisis avanzado de ley de ohm y resistencia eléctrica, ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de ley de ohm y resistencia eléctrica, las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 1 del programa de Física de 3.º Año."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Electromagnetismo y Campo Magnético",
+    "categoria": "Campo Magnético generado por Corrientes (Ampère y Biot-Savart)",
+    "dificultad": "Medio",
+    "pregunta": "Pregunta 48: En el contexto de Unidad 2: Electromagnetismo y Campo Magnético, enfocada en el análisis avanzado de campo magnético generado por corrientes (ampère y biot-savart), ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de campo magnético generado por corrientes (ampère y biot-savart), las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 48 del programa de Física de 3.º Año."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Inducción Electromagnética",
+    "categoria": "Autoinducción e Inductancia Mutua",
+    "dificultad": "Difícil",
+    "pregunta": "Pregunta 74: En el contexto de Unidad 3: Inducción Electromagnética, enfocada en el análisis avanzado de autoinducción e inductancia mutua, ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de autoinducción e inductancia mutua, las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 74 del programa de Física de 3.º Año."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Corriente Alterna y Circuitos RLC",
+    "categoria": "Reactancia Inductiva y Capacitiva",
+    "dificultad": "Fácil",
+    "pregunta": "Pregunta 82: En el contexto de Unidad 4: Corriente Alterna y Circuitos RLC, enfocada en el análisis avanzado de reactancia inductiva y capacitiva, ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de reactancia inductiva y capacitiva, las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 82 del programa de Física de 3.º Año."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5: Óptica Geométrica",
+    "categoria": "Instrumentos Ópticos Básicos (Lupas y Microscopios)",
+    "dificultad": "Medio",
+    "pregunta": "Pregunta 120: En el contexto de Unidad 5: Óptica Geométrica, enfocada en el análisis avanzado de instrumentos ópticos básicos (lupas y microscopios), ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de instrumentos ópticos básicos (lupas y microscopios), las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 120 del programa de Física de 3.º Año."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Óptica Ondulatoria e Interferencias",
+    "categoria": "Redes de Difracción",
+    "dificultad": "Difícil",
+    "pregunta": "Pregunta 128: En el contexto de Unidad 6: Óptica Ondulatoria e Interferencias, enfocada en el análisis avanzado de redes de difracción, ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de redes de difracción, las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 128 del programa de Física de 3.º Año."
+    }
+  },
+  {
+    "id": 7,
+    "unidad": "Unidad 7: Relatividad Especial (Fundamentos)",
+    "categoria": "Postulados de la Relatividad Especial de Einstein",
+    "dificultad": "Fácil",
+    "pregunta": "Pregunta 151: En el contexto de Unidad 7: Relatividad Especial (Fundamentos), enfocada en el análisis avanzado de postulados de la relatividad especial de einstein, ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de postulados de la relatividad especial de einstein, las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 151 del programa de Física de 3.º Año."
+    }
+  },
+  {
+    "id": 8,
+    "unidad": "Unidad 8: Física Cuántica y Dualidad Onda-Corpúsculo",
+    "categoria": "Efecto Fotoeléctrico y Fotones",
+    "dificultad": "Medio",
+    "pregunta": "Pregunta 177: En el contexto de Unidad 8: Física Cuántica y Dualidad Onda-Corpúsculo, enfocada en el análisis avanzado de efecto fotoeléctrico y fotones, ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de efecto fotoeléctrico y fotones, las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 177 del programa de Física de 3.º Año."
+    }
+  },
+  {
+    "id": 9,
+    "unidad": "Unidad 9: Física Atómica y Modelos Atómicos",
+    "categoria": "Espectros de Emisión y Absorción del Hidrógeno",
+    "dificultad": "Difícil",
+    "pregunta": "Pregunta 203: En el contexto de Unidad 9: Física Atómica y Modelos Atómicos, enfocada en el análisis avanzado de espectros de emisión y absorción del hidrógeno, ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de espectros de emisión y absorción del hidrógeno, las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 203 del programa de Física de 3.º Año."
+    }
+  },
+  {
+    "id": 10,
+    "unidad": "Unidad 10: Física Nuclear y Radiactividad",
+    "categoria": "Estructura Nuclear y Número Másico/Atómico",
+    "dificultad": "Fácil",
+    "pregunta": "Pregunta 226: En el contexto de Unidad 10: Física Nuclear y Radiactividad, enfocada en el análisis avanzado de estructura nuclear y número másico/atómico, ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de estructura nuclear y número másico/atómico, las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 226 del programa de Física de 3.º Año."
+    }
+  },
+  {
+    "id": 11,
+    "unidad": "Unidad 11: Semiconductores y Electrónica Básica",
+    "categoria": "Semiconductores Intrínsecos y Extrínsecos (Tipo P y Tipo N)",
+    "dificultad": "Medio",
+    "pregunta": "Pregunta 252: En el contexto de Unidad 11: Semiconductores y Electrónica Básica, enfocada en el análisis avanzado de semiconductores intrínsecos y extrínsecos (tipo p y tipo n), ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de semiconductores intrínsecos y extrínsecos (tipo p y tipo n), las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 252 del programa de Física de 3.º Año."
+    }
+  },
+  {
+    "id": 12,
+    "unidad": "Unidad 12: Astrofísica y Cosmología Básica",
+    "categoria": "Fondo Cósmico de Microondas",
+    "dificultad": "Difícil",
+    "pregunta": "Pregunta 299: En el contexto de Unidad 12: Astrofísica y Cosmología Básica, enfocada en el análisis avanzado de fondo cósmico de microondas, ¿cuál de las siguientes afirmaciones o formulaciones teóricas es correcta?",
+    "opciones": [
+      "El modelo teórico describe de forma exacta la interacción cuantitativa entre las variables físicas principales del fenómeno.",
+      "La magnitud analizada es completamente independiente de las condiciones de contorno o del medio de propagación.",
+      "Se evidencia una relación inversamente proporcional al cuadrado de la frecuencia en todas las circunstancias.",
+      "El sistema disipa energía de manera continua sin cumplir los principios de conservación establecidos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En el estudio de fondo cósmico de microondas, las leyes físicas del electromagnetismo, la óptica o la física moderna permiten modelar con rigor el comportamiento del sistema bajo condiciones controladas.",
+      "ejemplo": "Caso práctico de resolución analítica correspondiente a la pregunta 299 del programa de Física de 3.º Año."
+    }
+  }
+]

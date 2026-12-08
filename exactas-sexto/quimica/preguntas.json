@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1 (6º Año): Electrostática — Carga, Ley de Coulomb, Campo y Potencial Eléctrico",
+    "categoria": "Carga Eléctrica y Electrización",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cuál es la unidad de carga eléctrica en el Sistema Internacional (SI)?",
+    "opciones": [
+      "Amperio ($\\text{A}$)",
+      "Coulomb ($\\text{C}$)",
+      "Voltio ($\\text{V}$)",
+      "Faradio ($\\text{F}$)"
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Coulomb ($\\text{C}$)",
+    "respuesta_ampliada": {
+      "teoria": "En el Sistema Internacional de Unidades (SI), la cantidad de carga eléctrica se mide en coulombs ($\\text{C}$), definida como la carga transportada por una corriente constante de $1\\text{ A}$ en $1\\text{ s}$.",
+      "ejemplo": "Un electrón posee una carga elemental negativa de $-1,60 \\times 10^{-19}\\text{ C}$."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2 (6º Año): Corriente Eléctrica Continua, Resistencia, Ley de Ohm y Circuitos",
+    "categoria": "Resistencia Eléctrica y Resistividad",
+    "dificultad": "Medio",
+    "pregunta": "Un alambre cilíndrico de cierto metal tiene una resistencia de $12\\ \\Omega$. Si se toma otro alambre del mismo material y temperatura con el doble de longitud ($2L$) y el doble de área de sección transversal ($2A$), ¿cuál será su resistencia?",
+    "opciones": [
+      "$48\\ \\Omega$",
+      "$24\\ \\Omega$",
+      "$12\\ \\Omega$",
+      "$6\\ \\Omega$"
+    ],
+    "correcta": 2,
+    "respuesta_resumida": "$12\\ \\Omega$",
+    "respuesta_ampliada": {
+      "teoria": "Aplicando $R = \\rho \\frac{L}{A}$, si $L' = 2L$ y $A' = 2A$, resulta $R' = \\rho \\frac{2L}{2A} = \\rho \\frac{L}{A} = R$.",
+      "ejemplo": "El aumento por duplicar la longitud se compensa exactamente al duplicar el área transversal, manteniéndose en $12\\ \\Omega$."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3 (6º Año): Magnetismo e Inducción Electromagnética",
+    "categoria": "Ecuaciones de Maxwell y Ondas Electromagnéticas",
+    "dificultad": "Difícil",
+    "pregunta": "En una onda electromagnética que viaja en el vacío, la amplitud del campo eléctrico es $E_0 = 600\\text{ V/m}$. ¿Cuál es la amplitud del campo magnético asociado $B_0$ ($c = 3,00 \\times 10^8\\text{ m/s}$)?",
+    "opciones": [
+      "$2,00 \\times 10^{-6}\\text{ T}$",
+      "$1,80 \\times 10^{11}\\text{ T}$",
+      "$5,00 \\times 10^{5}\\text{ T}$",
+      "$2,00 \\times 10^{-8}\\text{ T}$"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "$2,00 \\times 10^{-6}\\text{ T}$",
+    "respuesta_ampliada": {
+      "teoria": "De las ecuaciones de Maxwell para una onda plana en el vacío se deduce $B_0 = \\frac{E_0}{c}$.",
+      "ejemplo": "Sustituyendo: $B_0 = \\frac{600\\text{ V/m}}{3,00 \\times 10^8\\text{ m/s}} = 2,00 \\times 10^{-6}\\text{ T}$ ($2,00\\ \\mu\\text{T}$)."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4 (6º Año): Óptica Física y Física Moderna",
+    "categoria": "Difracción y Redes de Difracción",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué es la difracción de la luz?",
+    "opciones": [
+      "El cambio de dirección de la luz al pasar de un medio a otro con distinto índice de refracción",
+      "La desviación o ensanchamiento de un frente de onda al pasar por una abertura o bordear un obstáculo",
+      "La absorción total de la luz por un cuerpo negro",
+      "La separación de colores en un prisma por refracción angular"
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "La desviación o ensanchamiento de un frente de onda al pasar por una abertura o bordear un obstáculo",
+    "respuesta_ampliada": {
+      "teoria": "De acuerdo con el principio de Huygens, cada punto de un frente de onda actúa como fuente secundaria de ondas esféricas que interfieren entre sí, produciendo zonas de luz y sombra tras aberturas u obstáculos.",
+      "ejemplo": "El ensanchamiento difractivo es muy notorio cuando el tamaño de la abertura es comparable o menor que la longitud de onda."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5 (6º Año): Integración, Mecánica Analítica y Física Aplicada",
+    "categoria": "Análisis Dimensional y Método Científico",
+    "dificultad": "Medio",
+    "pregunta": "Si una ecuación física propone que una magnitud $X$ con dimensiones $[X] = L T^{-1}$ es igual a $A \\cdot t + B \\cdot t^2$, donde $t$ tiene dimensión de tiempo ($[t] = T$), ¿cuáles son las dimensiones de las constantes $A$ y $B$ para que la ecuación sea dimensionalmente homogénea?",
+    "opciones": [
+      "$[A] = L T^{-2}$ y $[B] = L T^{-3}$",
+      "$[A] = L T^{-1}$ y $[B] = L T^{-2}$",
+      "$[A] = L$ y $[B] = L T^{-1}$",
+      "$[A] = T^{-1}$ y $[B] = T^{-2}$"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "$[A] = L T^{-2}$ y $[B] = L T^{-3}$",
+    "respuesta_ampliada": {
+      "teoria": "Por el principio de homogeneidad dimensional, cada término sumado debe tener la misma dimensión que el resultado: $[A][t] = L T^{-1} \\Rightarrow [A] = L T^{-2}$, y $[B][t]^2 = L T^{-1} \\Rightarrow [B] = L T^{-3}$.",
+      "ejemplo": "Si una fórmula no es dimensionalmente homogénea, es definitivamente incorrecta, aunque la homogeneidad dimensional por sí sola no garantiza que las constantes numéricas sean correctas."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Química Orgánica, Grupos Funcionales y Aplicaciones Contemporáneas",
+    "categoria": "Integración General de Química de 6º Año",
+    "dificultad": "Difícil",
+    "pregunta": "¿Cómo se relacionan el equilibrio químico (K) y la electroquímica (E°_celda) en una reacción redox reversible en condiciones estándar?",
+    "opciones": [
+      "Ambas describen aspectos termodinámicos de la espontaneidad y el estado de equilibrio: un E°_celda positivo corresponde a ΔG° < 0 y a una constante de equilibrio K > 1 (favoreciendo productos en condiciones estándar)",
+      "No tienen ninguna relación matemática ni conceptual",
+      "E°_celda positivo implica siempre K < 1",
+      "La constante de equilibrio es siempre igual a E°_celda"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "ΔG° = -nFE°_celda y ΔG° = -RT ln(K): un E°_celda > 0 implica ΔG° < 0 y ln(K) > 0, es decir, K > 1.",
+    "respuesta_ampliada": {
+      "teoria": "Integra termodinámica, equilibrio químico y electroquímica en un único marco coherente.",
+      "ejemplo": "E°_celda > 0 ⇔ ΔG° < 0 ⇔ K > 1."
+    }
+  }
+]

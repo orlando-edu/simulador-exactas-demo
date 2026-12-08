@@ -1,0 +1,26 @@
+{
+  "name": "Simulador de Exactas (1° a 6° Año)",
+  "short_name": "Exactas",
+  "description": "Simulador interactivo de exámenes de Matemática, Física y Química para nivel secundario.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#002B66",
+  "theme_color": "#002B66",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
+

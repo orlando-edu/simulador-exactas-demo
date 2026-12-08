@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Estructura Atómica y Modelos Atómicos",
+    "categoria": "Modelos Atómicos",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué científico propuso el primer modelo atómico con base experimental concibiendo al átomo como una esfera maciza, indivisible e indestructible?",
+    "opciones": [
+      "John Dalton.",
+      "Niels Bohr.",
+      "Erwin Schrödinger.",
+      "Ernest Rutherford."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "John Dalton.",
+    "respuesta_ampliada": {
+      "teoria": "En 1803, John Dalton postuló que la materia está formada por partículas diminutas e indivisibles llamadas átomos, y que los átomos de un mismo elemento son idénticos entre sí.",
+      "ejemplo": "Según Dalton, un átomo de hierro es una esfera sólida homogénea distinta en masa a un átomo de oxígeno."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Tabla Periódica y Propiedades Periódicas",
+    "categoria": "Ubicación en la Tabla Periódica",
+    "dificultad": "Medio",
+    "pregunta": "De acuerdo con su configuración electrónica ($Z = 14$), ¿en qué posición de la Tabla Periódica se ubica el Silicio ($\\text{Si}$)?",
+    "opciones": [
+      "Período 3, Grupo 14 (bloque $p$).",
+      "Período 4, Grupo 3 (bloque $d$).",
+      "Período 4, Grupo 14 (bloque $p$).",
+      "Período 3, Grupo 4 (bloque $f$)."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Período 3, Grupo 14 (bloque $p$).",
+    "respuesta_ampliada": {
+      "teoria": "El mayor nivel energético ocupado indica el período (3), el último subnivel que recibe electrones determina el bloque ($p$), y los electrones externos definen el grupo (14).",
+      "ejemplo": "El Silicio ($\\text{Si}$) posee 4 electrón(es) de valencia y se clasifica como metaloide."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Uniones Químicas y Estructuras de Lewis",
+    "categoria": "Enlace Covalente",
+    "dificultad": "Difícil",
+    "pregunta": "¿Qué es un enlace covalente coordinado o dativo?",
+    "opciones": [
+      "Un enlace covalente en el cual el par de electrones compartido es aportado íntegramente por uno solo de los átomos unidos.",
+      "Un enlace iónico donde dos cationes comparten un protón.",
+      "Un enlace metálico presente únicamente en aleaciones de hierro.",
+      "Un enlace que ocurre cuando un átomo pierde todos sus electrones internos."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Un enlace covalente en el cual el par de electrones compartido es aportado íntegramente por uno solo de los átomos unidos.",
+    "respuesta_ampliada": {
+      "teoria": "Una vez formado, el enlace dativo es indistinguible de un enlace covalente normal; requiere un átomo dador con un par libre (no enlazante) y un átomo aceptor con un orbital vacío.",
+      "ejemplo": "En el ion amonio ($\\text{NH}_4^+$), el nitrógeno del amoníaco ($\\text{NH}_3$) aporta su par libre para unirse a un protón $\\text{H}^+$."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Fuerzas Intermoleculares, Soluciones y Gases",
+    "categoria": "Leyes de los Gases",
+    "dificultad": "Fácil",
+    "pregunta": "Según la Ley de Boyle-Mariotte (a temperatura constante), ¿qué ocurre con el volumen de una masa fija de gas cuando se duplica la presión ejercida sobre él?",
+    "opciones": [
+      "El volumen se reduce a la mitad (son inversamente proporcionales: $P_1 \\cdot V_1 = P_2 \\cdot V_2$).",
+      "El volumen se duplica.",
+      "El volumen permanece constante.",
+      "El volumen aumenta cuatro veces."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "El volumen se reduce a la mitad (son inversamente proporcionales: $P_1 \\cdot V_1 = P_2 \\cdot V_2$).",
+    "respuesta_ampliada": {
+      "teoria": "En un proceso isotérmico ($T = \\text{cte}$), al aumentar la presión las partículas de gas se acercan ocupando un espacio proporcionalmente menor.",
+      "ejemplo": "Si $4\\text{ L}$ de gas a $1\\text{ atm}$ se comprimen a $2\\text{ atm}$ a temperatura constante, su nuevo volumen será $2\\text{ L}$."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5: Compuestos Inorgánicos: Nomenclatura y Formulación",
+    "categoria": "Ácidos Inorgánicos",
+    "dificultad": "Medio",
+    "pregunta": "¿Cuál es la diferencia estructural entre un hidrácido y un oxoácido?",
+    "opciones": [
+      "Los hidrácidos son compuestos binarios de hidrógeno con un no metal (sin oxígeno); los oxoácidos son compuestos ternarios formados por hidrógeno, un no metal y oxígeno.",
+      "Los hidrácidos contienen metales alcalinos y los oxoácidos contienen gases nobles.",
+      "Los hidrácidos son sólidos insolubles y los oxoácidos son metales conductores.",
+      "Los hidrácidos tienen siempre tres átomos de oxígeno y los oxoácidos ninguno."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Los hidrácidos son compuestos binarios de hidrógeno con un no metal (sin oxígeno); los oxoácidos son compuestos ternarios formados por hidrógeno, un no metal y oxígeno.",
+    "respuesta_ampliada": {
+      "teoria": "Los hidrácidos se forman con halógenos o calcógenos en solución acuosa ($\\text{HCl}(ac)$, $\\text{H}_2\\text{S}(ac)$), mientras que los oxoácidos provienen de la reacción entre un óxido ácido y agua ($\\text{H}_2\\text{SO}_4$, $\\text{HNO}_3$).",
+      "ejemplo": "El ácido clorhídrico ($\\text{HCl}$) es un hidrácido; el ácido nítrico ($\\text{HNO}_3$) es un oxoácido."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Reacciones Químicas, Balanceo y Estequiometría",
+    "categoria": "Volumen Molar",
+    "dificultad": "Difícil",
+    "pregunta": "¿Qué volumen ocupa $1\\text{ mol}$ de cualquier gas ideal medido en Condiciones Normales de Presión y Temperatura (CNPT: $1\\text{ atm}$ y $0\\,^{\\circ}\\text{C} = 273\\text{ K}$)?",
+    "opciones": [
+      "$22,4\\text{ litros}$.",
+      "$1,0\\text{ litro}$.",
+      "$100\\text{ litros}$.",
+      "$6,02\\text{ litros}$."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "$22,4\\text{ litros}$.",
+    "respuesta_ampliada": {
+      "teoria": "De acuerdo con la hipótesis de Avogadro, volúmenes iguales de distintos gases en las mismas condiciones de $P$ y $T$ contienen igual número de moléculas; en CNPT ese volumen molar es $22,4\\text{ L/mol}$.",
+      "ejemplo": "$2\\text{ moles}$ de $\\text{O}_2$ o de $\\text{CO}_2$ en CNPT ocupan $2 \\times 22,4 = 44,8\\text{ L}$."
+    }
+  }
+]

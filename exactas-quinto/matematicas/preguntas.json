@@ -1,0 +1,117 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Funciones, Límites y Continuidad",
+    "categoria": "Dominio, Imagen y Definición de Función",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cuál es el dominio natural (máximo subconjunto de números reales) de la función f(x) = 1 / (x - 3)?",
+    "opciones": [
+      "Todos los números reales distintos de 3: R \\ {3}",
+      "Todos los números reales mayores que 3: (3, +∞)",
+      "Todos los números reales: R",
+      "Solo los números reales menores que 3: (-∞, 3)"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La división por cero no está definida en R, por lo que debe excluirse el valor de x que anula el denominador: x - 3 = 0 ⇔ x = 3.",
+    "respuesta_ampliada": {
+      "teoria": "Para funciones racionales de la forma P(x)/Q(x), el dominio natural está formado por todos los x ∈ R tales que Q(x) ≠ 0.",
+      "ejemplo": "En f(x) = 1/(x - 3), x = 3 anula el denominador, por lo que Dom(f) = (-∞, 3) ∪ (3, +∞)."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Cálculo Diferencial — Derivadas y Aplicaciones",
+    "categoria": "Regla de la Cadena",
+    "dificultad": "Medio",
+    "pregunta": "Según la regla de la cadena, ¿cuál es la derivada de la función compuesta h(x) = (3x^2 + 1)^5?",
+    "opciones": [
+      "h'(x) = 5(3x^2 + 1)^4 · 6x = 30x(3x^2 + 1)^4",
+      "h'(x) = 5(3x^2 + 1)^4",
+      "h'(x) = 5(6x)^4",
+      "h'(x) = (3x^2 + 1)^4 · 6x"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Se deriva la función exterior u^5 como 5u^4 y se multiplica por la derivada de la función interior u = 3x^2 + 1, que es 6x.",
+    "respuesta_ampliada": {
+      "teoria": "Formalmente, [f(g(x))]' = f'(g(x)) · g'(x).",
+      "ejemplo": "5(3x^2 + 1)^4 · (6x) = 30x(3x^2 + 1)^4."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Cálculo Integral — Primitivas, Integral Definida y Aplicaciones",
+    "categoria": "Método de Integración por Partes",
+    "dificultad": "Difícil",
+    "pregunta": "Usando integración por partes (con u = ln(x) y dv = 1 dx), ¿cuál es la integral indefinida ∫ ln(x) dx para x > 0?",
+    "opciones": [
+      "x · ln(x) - x + C",
+      "1 / x + C",
+      "x · ln(x) + x + C",
+      "[ln(x)]^2 / 2 + C"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Con u = ln(x) (du = dx/x) y dv = dx (v = x): ∫ ln(x) dx = x·ln(x) - ∫ x·(1/x) dx = x·ln(x) - ∫ 1 dx = x·ln(x) - x + C.",
+    "respuesta_ampliada": {
+      "teoria": "Es una aplicación clásica de integración por partes donde dv es simplemente dx.",
+      "ejemplo": "Derivando x·ln(x) - x + C: 1·ln(x) + x(1/x) - 1 = ln(x)."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Trigonometría Analítica, Vectores y Geometría Analítica",
+    "categoria": "Identidades Trigonométricas",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cuál es la identidad trigonométrica pitagórica fundamental válida para todo ángulo θ ∈ R?",
+    "opciones": [
+      "sen^2(θ) + cos^2(θ) = 1",
+      "sen(θ) + cos(θ) = 1",
+      "tan^2(θ) + cot^2(θ) = 1",
+      "sen(2θ) = 2 · sen^2(θ)"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "En la circunferencia unitaria de radio 1, las coordenadas de un punto asociado a θ son (cos θ, sen θ), por lo que por el teorema de Pitágoras se cumple sen^2(θ) + cos^2(θ) = 1.",
+    "respuesta_ampliada": {
+      "teoria": "Dividiendo ambos miembros por cos^2(θ) (cuando cos θ ≠ 0) se obtiene 1 + tan^2(θ) = sec^2(θ).",
+      "ejemplo": "Para θ = π/3: (√3/2)^2 + (1/2)^2 = 3/4 + 1/4 = 1."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5: Probabilidad y Estadística",
+    "categoria": "Espacio Muestral, Sucesos y Regla de Laplace",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué significa que dos sucesos A y B sean mutuamente excluyentes (o disjuntos)?",
+    "opciones": [
+      "Que no pueden ocurrir simultáneamente (A ∩ B = ∅), por lo que P(A ∩ B) = 0 y P(A ∪ B) = P(A) + P(B)",
+      "Que la ocurrencia de A no altera la probabilidad de B",
+      "Que A está contenido dentro de B",
+      "Que P(A) + P(B) = 0"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Dos sucesos son disjuntos cuando su intersección es vacía; en ese caso la probabilidad de la unión es la suma directa P(A) + P(B).",
+    "respuesta_ampliada": {
+      "teoria": "Para sucesos generales (no necesariamente disjuntos), la regla de la adición es P(A ∪ B) = P(A) + P(B) - P(A ∩ B).",
+      "ejemplo": "En una tirada de dado, 'sacar 2' y 'sacar 5' son mutuamente excluyentes."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Repaso Integrador y Problemas Aplicados del Ciclo Superior",
+    "categoria": "Modelización y Análisis de Funciones",
+    "dificultad": "Medio",
+    "pregunta": "Un tanque de agua de 1.000 litros comienza a vaciarse a razón constante de 25 litros por minuto. ¿Qué función lineal V(t) expresa el volumen restante (en litros) al cabo de t minutos (para 0 ≤ t ≤ 40)?",
+    "opciones": [
+      "V(t) = 1000 - 25t",
+      "V(t) = 1000 + 25t",
+      "V(t) = 25t - 1000",
+      "V(t) = 1000 / (25t)"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "El valor inicial en t = 0 es 1000 L y la tasa de variación es -25 L/min, por lo que V(t) = 1000 - 25t.",
+    "respuesta_ampliada": {
+      "teoria": "En modelos lineales V(t) = V_0 + m·t, la ordenada al origen V_0 es el estado inicial y la pendiente m es la tasa constante de cambio.",
+      "ejemplo": "A los 10 minutos quedan V(10) = 1000 - 25(10) = 750 litros; se vacía por completo a los t = 40 min."
+    }
+  }
+]
+

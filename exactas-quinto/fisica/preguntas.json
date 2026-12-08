@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1 (5º Año): Termodinámica — Temperatura, Calor y Leyes Termodinámicas",
+    "categoria": "Temperatura y Dilatación Térmica",
+    "dificultad": "Fácil",
+    "pregunta": "¿A qué temperatura absoluta en kelvin ($T_K$) equivale una temperatura de $0^\\circ\\text{C}$ (usando $T = t_c + 273$)?",
+    "opciones": [
+      "$100\\text{ K}$",
+      "$273\\text{ K}$",
+      "$32.0\\text{ K}$",
+      "$273\\text{ K}$"
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "$273\\text{ K}$",
+    "respuesta_ampliada": {
+      "teoria": "La conversión aproximada de Celsius a kelvin es $T_K = t_c + 273$; un cambio de $1^\\circ\\text{C}$ equivale a un cambio de $1\\text{ K}$.",
+      "ejemplo": "Para $t_c = 0^\\circ\\text{C}$, resulta $T_K = 0 + 273 = 273\\text{ K}$."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2 (5º Año): Electrostática — Carga, Coulomb y Campo Eléctrico",
+    "categoria": "Carga Eléctrica y Electrización",
+    "dificultad": "Medio",
+    "pregunta": "¿En qué consiste la electrización por **frotamiento**?",
+    "opciones": [
+      "En igualar la temperatura de dos cuerpos en contacto térmico.",
+      "En eliminar la masa de los electrones dentro de un aislante.",
+      "Dos materiales distintos se frotan entre sí y se transfieren electrones por diferencia de afinidad electrónica.",
+      "En convertir neutrones en protones mediante un campo magnético uniforme."
+    ],
+    "correcta": 2,
+    "respuesta_resumida": "Dos materiales distintos se frotan entre sí y se transfieren electrones por diferencia de afinidad electrónica.",
+    "respuesta_ampliada": {
+      "teoria": "La electrización redistribuye cargas eléctricas preexistentes en la materia.",
+      "ejemplo": "La electrización por frotamiento es un mecanismo clásico estudiado en electrostática."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3 (5º Año): Potencial Eléctrico y Capacitores",
+    "categoria": "Capacitores y Dieléctricos",
+    "dificultad": "Difícil",
+    "pregunta": "¿Cuánta energía electrostática almacena un capacitor de $C = 10\\,\\mu\\text{F}$ cargado a $V = 10\\text{ V}$ usando $U_E = \\frac{1}{2} C V^2$?",
+    "opciones": [
+      "$0.125\\text{ mJ}$",
+      "$0.5\\text{ mJ}$",
+      "$0.1\\text{ mJ}$",
+      "$1.0\\text{ mJ}$"
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "$0.5\\text{ mJ}$",
+    "respuesta_ampliada": {
+      "teoria": "La energía almacenada en un capacitor cargado es $U_E = \\frac{1}{2} C V^2 = \\frac{1}{2} Q V = \\frac{Q^2}{2C}$.",
+      "ejemplo": "Calculamos $U_E = \\frac{1}{2} (10\\times 10^{-6}) (10)^2 = 0.0005\\text{ J} = 0.5\\text{ mJ}$."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4 (5º Año): Electrodinámica — Corriente, Ohm y Circuitos",
+    "categoria": "Corriente Eléctrica y Resistencia",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cómo depende la resistencia eléctrica ($R$) de un conductor cilíndrico homogéneo de longitud $L$, área transversal $A$ y resistividad $\\rho$?",
+    "opciones": [
+      "Es independiente de la geometría y del material del conductor.",
+      "$R = \\rho \\frac{A}{L}$ (disminuye con la longitud y aumenta con el área).",
+      "$R = \\rho \\frac{L}{A}$ (aumenta con la longitud $L$ y disminuye al aumentar el área transversal $A$).",
+      "$R = \\frac{A}{\\rho L}$."
+    ],
+    "correcta": 2,
+    "respuesta_resumida": "$R = \\rho \\frac{L}{A}$ (aumenta con la longitud $L$ y disminuye al aumentar el área transversal $A$).",
+    "respuesta_ampliada": {
+      "teoria": "Un conductor más largo ofrece mayor oposición al paso de carga, mientras que una mayor sección transversal facilita el flujo.",
+      "ejemplo": "Duplicar la longitud de un alambre uniforme duplica su resistencia; duplicar su área la reduce a la mitad."
+    }
+  }
+  {
+    "id": 5,
+    "unidad": "Unidad 5 (5º Año): Magnetismo y Fuerzas Magnéticas",
+    "categoria": "Fuerza Magnética sobre Cargas y Corrientes",
+    "dificultad": "Medio",
+    "pregunta": "¿Cuál es la fuerza magnética sobre una carga eléctrica que se encuentra **en reposo** ($v = 0$) en el interior de un campo magnético uniforme?",
+    "opciones": [
+      "Máxima y paralela a $\\vec{B}$.",
+      "Igual a $q \\cdot B$.",
+      "Cero ($\\vec{F}_M = \\vec{0}$), porque la fuerza magnética sobre una carga puntual requiere movimiento relativo respecto al campo magnético.",
+      "Igual a la fuerza gravitatoria multiplicada por $B$."
+    ],
+    "correcta": 2,
+    "respuesta_resumida": "Cero ($\\vec{F}_M = \\vec{0}$), porque la fuerza magnética sobre una carga puntual requiere movimiento relativo respecto al campo magnético.",
+    "respuesta_ampliada": {
+      "teoria": "Un campo magnético ejerce fuerza sobre cargas en movimiento (o corrientes), no sobre cargas estacionarias.",
+      "ejemplo": "Si una carga se mueve paralela o antiparalela a $\\vec{B}$ ($\\theta = 0^\\circ$ o $180^\\circ$), la fuerza magnética también es nula."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6 (5º Año): Inducción Electromagnética y Ondas EM",
+    "categoria": "Inductancia y Corriente Alterna",
+    "dificultad": "Difícil",
+    "pregunta": "¿Cómo se relacionan el valor eficaz (RMS) y el valor pico ($I_0$ o $V_0$) de una señal sinusoidal simétrica?",
+    "opciones": [
+      "$I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}} \\approx 0{,}707 I_0$ (y análogamente $V_{\\text{rms}} = \\frac{V_0}{\\sqrt{2}}$).",
+      "$I_{\\text{rms}} = 2 I_0$.",
+      "$I_{\\text{rms}} = \\sqrt{2} I_0$.",
+      "$I_{\\text{rms}} = 0$ siempre."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "$I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}} \\approx 0{,}707 I_0$ (y análogamente $V_{\\text{rms}} = \\frac{V_0}{\\sqrt{2}}$).",
+    "respuesta_ampliada": {
+      "teoria": "El valor eficaz corresponde a la corriente continua que disiparía la misma potencia promedio en una resistencia pura.",
+      "ejemplo": "Si la tensión pico es $V_0 \\approx 311\\text{ V}$, su valor eficaz es $V_{\\text{rms}} \\approx 220\\text{ V}$."
+    }
+  }
+]

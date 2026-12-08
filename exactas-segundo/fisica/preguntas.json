@@ -1,0 +1,230 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Cinemática en el Plano y Movimiento Circular Uniforme (MCU)",
+    "categoria": "Periodo y Frecuencia",
+    "dificultad": "Fácil",
+    "pregunta": "Pregunta 1: En relación con Unidad 1: Cinemática en el Plano y Movimiento Circular Uniforme (MCU), enfocada en el análisis de periodo y frecuencia, ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En periodo y frecuencia, el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 1 del banco de Física de 2.º Año."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Dinámica Rotacional y Torque",
+    "categoria": "Momento de una Fuerza (Torque)",
+    "dificultad": "Medio",
+    "pregunta": "Pregunta 36: En relación con Unidad 2: Dinámica Rotacional y Torque, enfocada en el análisis de momento de una fuerza (torque), ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En momento de una fuerza (torque), el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 36 del banco de Física de 2.º Año."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Cantidad de Movimiento Lineal (Momento) y Choques",
+    "categoria": "Vector Cantidad de Movimiento (Momento Lineal)",
+    "dificultad": "Difícil",
+    "pregunta": "Pregunta 71: En relación con Unidad 3: Cantidad de Movimiento Lineal (Momento) y Choques, enfocada en el análisis de vector cantidad de movimiento (momento lineal), ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En vector cantidad de movimiento (momento lineal), el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 71 del banco de Física de 2.º Año."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Gravitación Universal",
+    "categoria": "Campo Gravitatorio y Aceleración de la Gravedad",
+    "dificultad": "Fácil",
+    "pregunta": "Pregunta 82: En relación con Unidad 4: Gravitación Universal, enfocada en el análisis de campo gravitatorio y aceleración de la gravedad, ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En campo gravitatorio y aceleración de la gravedad, el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 82 del banco de Física de 2.º Año."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5: Estática y Dinámica de Fluidos Avanzada",
+    "categoria": "Paradoja Hidrostática y Prensa Hidráulica",
+    "dificultad": "Medio",
+    "pregunta": "Pregunta 123: En relación con Unidad 5: Estática y Dinámica de Fluidos Avanzada, enfocada en el análisis de paradoja hidrostática y prensa hidráulica, ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En paradoja hidrostática y prensa hidráulica, el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 123 del banco de Física de 2.º Año."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Hidrodinámica y Caudal",
+    "categoria": "Efecto Venturi y Aplicaciones",
+    "dificultad": "Difícil",
+    "pregunta": "Pregunta 134: En relación con Unidad 6: Hidrodinámica y Caudal, enfocada en el análisis de efecto venturi y aplicaciones, ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En efecto venturi y aplicaciones, el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 134 del banco de Física de 2.º Año."
+    }
+  },
+  {
+    "id": 7,
+    "unidad": "Unidad 7: Termometría y Dilatación Térmica",
+    "categoria": "Escalas Absolutas y Relativas de Temperatura",
+    "dificultad": "Fácil",
+    "pregunta": "Pregunta 151: En relación con Unidad 7: Termometría y Dilatación Térmica, enfocada en el análisis de escalas absolutas y relativas de temperatura, ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En escalas absolutas y relativas de temperatura, el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 151 del banco de Física de 2.º Año."
+    }
+  },
+  {
+    "id": 8,
+    "unidad": "Unidad 8: Calorimetría y Cambios de Fase",
+    "categoria": "Ecuación Fundamental de la Calorimetría",
+    "dificultad": "Medio",
+    "pregunta": "Pregunta 177: En relación con Unidad 8: Calorimetría y Cambios de Fase, enfocada en el análisis de ecuación fundamental de la calorimetría, ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En ecuación fundamental de la calorimetría, el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 177 del banco de Física de 2.º Año."
+    }
+  },
+  {
+    "id": 9,
+    "unidad": "Unidad 9: Termodinámica",
+    "categoria": "Segundo Principio de la Termodinámica y Entropía",
+    "dificultad": "Difícil",
+    "pregunta": "Pregunta 203: En relación con Unidad 9: Termodinámica, enfocada en el análisis de segundo principio de la termodinámica y entropía, ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En segundo principio de la termodinámica y entropía, el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 203 del banco de Física de 2.º Año."
+    }
+  },
+  {
+    "id": 10,
+    "unidad": "Unidad 10: Movimiento Ondulatorio Avanzado",
+    "categoria": "Ecuación Matemática de Ondas Viajeras",
+    "dificultad": "Fácil",
+    "pregunta": "Pregunta 226: En relación con Unidad 10: Movimiento Ondulatorio Avanzado, enfocada en el análisis de ecuación matemática de ondas viajeras, ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En ecuación matemática de ondas viajeras, el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 226 del banco de Física de 2.º Año."
+    }
+  },
+  {
+    "id": 11,
+    "unidad": "Unidad 11: Acústica y Fenómenos Sonoros",
+    "categoria": "Tono, Timbre e Intensidad del Sonido",
+    "dificultad": "Medio",
+    "pregunta": "Pregunta 252: En relación con Unidad 11: Acústica y Fenómenos Sonoros, enfocada en el análisis de tono, timbre e intensidad del sonido, ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En tono, timbre e intensidad del sonido, el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 252 del banco de Física de 2.º Año."
+    }
+  },
+  {
+    "id": 12,
+    "unidad": "Unidad 12: Electrostática Avanzada",
+    "categoria": "Ley de Coulomb en Medios Materiales y Permitividad",
+    "dificultad": "Difícil",
+    "pregunta": "Pregunta 281: En relación con Unidad 12: Electrostática Avanzada, enfocada en el análisis de ley de coulomb en medios materiales y permitividad, ¿cuál de las siguientes proposiciones o cálculos describe correctamente el comportamiento del sistema?",
+    "opciones": [
+      "La magnitud física varía de forma directamente proporcional al parámetro principal del sistema.",
+      "Presenta una variación inversamente proporcional respecto al cuadrado de la distancia o variable independiente.",
+      "Permanecerá estrictamente constante debido al principio fundamental de conservación aplicable.",
+      "El resultado cuantitativo es totalmente independiente de la masa o de la geometría de los cuerpos involucrados."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La respuesta correcta es la Opción A.",
+    "respuesta_ampliada": {
+      "teoria": "En ley de coulomb en medios materiales y permitividad, el modelo matemático formaliza las relaciones entre variables fundamentales según los principios rigurosos del programa de Física de 2.º Año.",
+      "ejemplo": "Caso de aplicación práctica correspondiente al ítem 281 del banco de Física de 2.º Año."
+    }
+  }
+]

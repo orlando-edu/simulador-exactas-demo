@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Introducción a la Química Orgánica, Hibridación e Hidrocarburos",
+    "categoria": "Características del Átomo de Carbono y Enlace Covalente",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cuál es la valencia covalente habitual del átomo de carbono en los compuestos orgánicos neutros?",
+    "opciones": [
+      "4 (tetravalencia, formando cuatro enlaces covalentes)",
+      "2 (divalencia, formando dos enlaces covalentes)",
+      "1 (monovalencia)",
+      "6 (hexavalencia en hidrocarburos sencillos)"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "El carbono tiene configuración electrónica de valencia 2s^2 2p^2 y suele compartir cuatro electrones para completar el octeto (tetravalencia).",
+    "respuesta_ampliada": {
+      "teoria": "La tetravalencia del carbono y su capacidad de formar cadenas estables (catenación) con enlaces simples, dobles o triples explican la enorme variedad de moléculas orgánicas.",
+      "ejemplo": "En el metano (CH_4), el carbono forma cuatro enlaces covalentes simples con cuatro átomos de hidrógeno."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Grupos Funcionales Oxigenados y Nitrogenados",
+    "categoria": "Amidas y Enlace Peptídico",
+    "dificultad": "Medio",
+    "pregunta": "¿Por qué las amidas (como la etanamida) son bases mucho más débiles que las aminas (como la etilamina)?",
+    "opciones": [
+      "Porque el par solitario del nitrógeno en una amida está conjugado/deslocalizado por resonancia con el grupo carbonilo (C=O), reduciendo su disponibilidad para aceptar protones",
+      "Porque las amidas no tienen átomos de nitrógeno",
+      "Porque las amidas son ácidos minerales fuertes",
+      "Porque el carbono del carbonilo cede electrones al nitrógeno haciéndolo un ácido fuerte"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La resonancia entre el N y el C=O deslocaliza el par electrónico del nitrógeno y estabiliza la amida neutra, haciendo mucho menos favorable la protonación del N que en una amina.",
+    "respuesta_ampliada": {
+      "teoria": "Esta deslocalización electrónica también explica el carácter parcial de doble enlace del enlace C–N en las amidas y en los enlaces peptídicos.",
+      "ejemplo": "Las aminas son básicas (aceptan H^+), mientras que las amidas simples son prácticamente neutras en agua."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Estereoquímica, Biomoléculas y Polímeros",
+    "categoria": "Ácidos Nucleicos (ADN y ARN)",
+    "dificultad": "Difícil",
+    "pregunta": "En la doble hélice del ADN, ¿qué pares de bases nitrogenadas son complementarios entre las dos hebras antiparalelas y cuántos puentes de hidrógeno forman característicamente cada par?",
+    "opciones": [
+      "Adenina con timina (A=T, mediante 2 puentes de hidrógeno) y guanina con citosina (G≡C, mediante 3 puentes de hidrógeno)",
+      "Adenina con guanina (5 puentes de hidrógeno) y citosina con uracilo (1 puente de hidrógeno)",
+      "Timina con citosina (4 puentes de hidrógeno) y adenina con uracilo (3 puentes de hidrógeno)",
+      "Todas las bases se aparean entre sí mediante enlaces covalentes triples"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "El apareamiento complementario en el ADN es A con T (2 puentes de hidrógeno) y G con C (3 puentes de hidrógeno).",
+    "respuesta_ampliada": {
+      "teoria": "Debido a que el par G–C forma tres puentes de hidrógeno frente a los dos del par A–T, los segmentos de ADN con mayor porcentaje de G+C suelen requerir mayor energía térmica para separarse (mayor temperatura de fusión).",
+      "ejemplo": "Si una hebra tiene 5'-ATGC-3', la hebra complementaria antiparalela es 3'-TACG-5'."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Reacciones Químicas Orgánicas, Mecanismos y Aplicaciones",
+    "categoria": "Oxidación y Reducción en Química Orgánica",
+    "dificultad": "Fácil",
+    "pregunta": "En química orgánica, ¿qué suele indicar un aumento en el número de enlaces C–O (o una pérdida de enlaces C–H) en un átomo de carbono?",
+    "opciones": [
+      "Que ese átomo de carbono se ha oxidado",
+      "Que ese átomo de carbono se ha reducido",
+      "Que no ha ocurrido ningún cambio químico",
+      "Que el carbono ha perdido su valencia covalente"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "La oxidación de un carbono orgánico suele corresponder a ganar enlaces con átomos más electronegativos (como oxígeno o halógenos) o perder enlaces con hidrógeno.",
+    "respuesta_ampliada": {
+      "teoria": "Por el contrario, ganar enlaces C–H o perder enlaces C–O/C–halógeno suele corresponder a una reducción.",
+      "ejemplo": "Metano (CH_4) -> metanol (CH_3OH) -> metanal (HCHO) -> ácido metanoico (HCOOH) -> CO_2 representa una serie de oxidación progresiva del carbono."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5: Química Orgánica Avanzada, Espectroscopía, Polímeros y Bioquímica Aplicada",
+    "categoria": "Derivados de Ácidos Carboxílicos (Ésteres, Amidas, Haluros y Anhídridos)",
+    "dificultad": "Medio",
+    "pregunta": "¿Cuál es la estructura general de un cloruro de acilo (haluro de ácido carboxílico)?",
+    "opciones": [
+      "R–CO–Cl (un grupo carbonilo unido a un grupo alquilo/arilo y a un átomo de cloro)",
+      "R–CH_2–Cl sin grupo carbonilo",
+      "R–SO_3H",
+      "R–N_2^+"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Un cloruro de acilo reemplaza el –OH del grupo carboxilo (–COOH) por un átomo de cloro (–CO–Cl).",
+    "respuesta_ampliada": {
+      "teoria": "Los cloruros de acilo suelen ser derivados de ácido muy reactivos frente a nucleófilos (como agua, alcoholes o aminas) porque el ion cloruro es un buen grupo saliente y el carbonilo está fuertemente activado.",
+      "ejemplo": "CH_3–CO–Cl es el cloruro de etanoílo (cloruro de acetilo)."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Integración, Síntesis Orgánica, Biotecnología y Química de los Materiales",
+    "categoria": "Rutas de Síntesis Orgánica y Retrosíntesis Básica",
+    "dificultad": "Difícil",
+    "pregunta": "¿Qué implica diseñar una ruta de síntesis orgánica desde un material de partida sencillo hacia un producto objetivo complejo?",
+    "opciones": [
+      "Planificar una secuencia de reacciones selectivas que construyan el esqueleto carbonado necesario, introduzcan o transformen grupos funcionales en el orden adecuado y controlen regioselectividad o estereoquímica minimizando subproductos",
+      "Mezclar todos los reactivos posibles al azar hasta que aparezca algún sólido",
+      "Evitar cualquier control de temperatura, estequiometría o grupo funcional",
+      "Cambiar la identidad de los elementos químicos por transmutación ordinaria"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Una buena síntesis orgánica equilibra la formación de enlaces C–C, la interconversión de grupos funcionales, la selectividad y la eficiencia.",
+    "respuesta_ampliada": {
+      "teoria": "El orden de las etapas importa: introducir o proteger ciertos grupos antes que otros evita reacciones secundarias indeseadas.",
+      "ejemplo": "Oxidar un alcohol primario a ácido carboxílico en el momento adecuado de una secuencia sintética."
+    }
+  }
+]

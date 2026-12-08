@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1 (6º Año): Electrostática — Carga, Ley de Coulomb, Campo y Potencial Eléctrico",
+    "categoria": "Carga Eléctrica y Electrización",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cuál es la unidad de carga eléctrica en el Sistema Internacional (SI)?",
+    "opciones": [
+      "Amperio ($\\text{A}$)",
+      "Coulomb ($\\text{C}$)",
+      "Voltio ($\\text{V}$)",
+      "Faradio ($\\text{F}$)"
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Coulomb ($\\text{C}$)",
+    "respuesta_ampliada": {
+      "teoria": "En el Sistema Internacional de Unidades (SI), la cantidad de carga eléctrica se mide en coulombs ($\\text{C}$), definida como la carga transportada por una corriente constante de $1\\text{ A}$ en $1\\text{ s}$.",
+      "ejemplo": "Un electrón posee una carga elemental negativa de $-1,60 \\times 10^{-19}\\text{ C}$."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2 (6º Año): Corriente Eléctrica Continua, Resistencia, Ley de Ohm y Circuitos",
+    "categoria": "Intensidad de Corriente Eléctrica",
+    "dificultad": "Medio",
+    "pregunta": "Por un conductor metálico circula una corriente constante de $2,5\\text{ A}$ durante $4,0\\text{ minutos}$. ¿Cuánta carga eléctrica total atraviesa una sección del conductor en ese lapso?",
+    "opciones": [
+      "$10\\text{ C}$",
+      "$96\\text{ C}$",
+      "$600\\text{ C}$",
+      "$150\\text{ C}$"
+    ],
+    "correcta": 2,
+    "respuesta_resumida": "$600\\text{ C}$",
+    "respuesta_ampliada": {
+      "teoria": "De $I = \\frac{\\Delta Q}{\\Delta t}$ se despeja $\\Delta Q = I \\cdot \\Delta t$, expresando el tiempo en segundos ($1\\text{ min} = 60\\text{ s}$).",
+      "ejemplo": "Con $I = 2,5\\text{ A}$ y $\\Delta t = 4,0 \\times 60 = 240\\text{ s}$: $\\Delta Q = (2,5\\text{ A})(240\\text{ s}) = 600\\text{ C}$."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3 (6º Año): Magnetismo e Inducción Electromagnética",
+    "categoria": "Fuerza Magnética sobre Cargas en Movimiento",
+    "dificultad": "Difícil",
+    "pregunta": "Una partícula de masa $m$ y carga $q$ ingresa con velocidad $\\vec{v}$ perpendicular a un campo magnético uniforme $\\vec{B}$, describiendo una trayectoria circular uniforme. ¿Cuál es la expresión del radio $R$ de dicha órbita?",
+    "opciones": [
+      "$R = \\frac{q B}{m v}$",
+      "$R = \\frac{m v}{|q| B}$",
+      "$R = \\frac{m v^2}{|q| B}$",
+      "$R = \\frac{|q| B v}{m}$"
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "$R = \\frac{m v}{|q| B}$",
+    "respuesta_ampliada": {
+      "teoria": "La fuerza magnética actúa como fuerza centrípeta: $|q| v B = \\frac{m v^2}{R}$, de donde se despeja el radio de ciclotrón $R = \\frac{m v}{|q| B}$.",
+      "ejemplo": "A mayor masa o velocidad, mayor es el radio de curvatura; a mayor campo magnético, más cerrada es la órbita."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4 (6º Año): Óptica Física y Física Moderna",
+    "categoria": "Naturaleza de la Luz e Interferencia",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué fenómeno ondulatorio quedó demostrado de manera concluyente con el experimento de la doble rendija de Thomas Young?",
+    "opciones": [
+      "La cuantización de la energía luminosa en fotones",
+      "La interferencia constructiva y destructiva de la luz, confirmando su naturaleza ondulatoria",
+      "El efecto fotoeléctrico sobre superficies metálicas",
+      "La dispersión de rayos X por redes cristalinas"
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "La interferencia constructiva y destructiva de la luz, confirmando su naturaleza ondulatoria",
+    "respuesta_ampliada": {
+      "teoria": "Cuando luz coherente y monocromática pasa por dos rendijas estrechas separadas una distancia $d$, las ondas emergentes interfieren en una pantalla formando franjas brillantes (interferencia constructiva) y oscuras (interferencia destructiva).",
+      "ejemplo": "En el centro geométrico de la pantalla ($y = 0$) se observa siempre un máximo central brillante porque la diferencia de camino óptico entre ambas rendijas es cero."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5 (6º Año): Integración, Mecánica Analítica y Física Aplicada",
+    "categoria": "Semiconductores y Electrónica Básica",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué tipo de portadores mayoritarios se obtienen al dopar silicio tetravalente con impurezas pentavalentes (como fósforo o arsénico)?",
+    "opciones": [
+      "Semiconductor tipo p, con huecos como portadores mayoritarios",
+      "Semiconductor tipo n, con electrones como portadores mayoritarios",
+      "Aislante perfecto",
+      "Metal supercondutor"
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Semiconductor tipo n, con electrones como portadores mayoritarios",
+    "respuesta_ampliada": {
+      "teoria": "Cada átomo donador pentavalente aporta $4$ electrones de enlace covalente y $1$ electrón adicional débilmente ligado que pasa con facilidad a la banda de conducción.",
+      "ejemplo": "El dopado con elementos trivalentes (como el boro) crea vacantes o huecos y produce un semiconductor tipo p."
+    }
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Sistemas de Números Enteros",
+    "categoria": "Números Enteros",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué es el conjunto de los números enteros (Z) y cuáles son sus características principales?",
+    "opciones": [
+      "Es el conjunto Z = {..., -3, -2, -1, 0, 1, 2, 3, ...}, compuesto por los enteros negativos, el cero y los enteros positivos.",
+      "Es el conjunto de números que incluye únicamente fracciones positivas y decimales finitos.",
+      "Es un conjunto finito que no contiene al número cero ni a los números negativos.",
+      "Son únicamente los números naturales pares y sus opuestos racionales."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Es el conjunto Z = {..., -3, -2, -1, 0, 1, 2, 3, ...}, que incluye enteros negativos, el cero y los positivos.",
+    "respuesta_ampliada": {
+      "teoria": "El conjunto Z extiende a los números naturales para responder a situaciones como deudas, temperaturas bajo cero o profundidades. Todo número entero tiene un opuesto que se encuentra a la misma distancia del cero.",
+      "ejemplo": "El opuesto de +15 es -15. El antecesor de -5 es -6 y su sucesor es -4. Entre -2 y 2 existen tres números enteros (-1, 0, 1)."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Números Racionales y Expresiones Fraccionarias",
+    "categoria": "Operaciones en Q",
+    "dificultad": "Medio",
+    "pregunta": "¿Cuál es la propiedad que permite transformar la división entre dos fracciones racionales (a/b ÷ c/d) en una multiplicación en Q?",
+    "opciones": [
+      "La propiedad conmutativa del cociente entero.",
+      "Multiplicar el dividendo a/b por el inverso multiplicativo del divisor (d/c): (a/b) * (d/c).",
+      "Restar los denominadores y simplificar los numeradores entre dos.",
+      "Cancelar los denominadores y resolver como división en Z."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Dividir equivale a multiplicar por el inverso multiplicativo del divisor: (a/b) * (d/c).",
+    "respuesta_ampliada": {
+      "teoria": "En el conjunto Q, todo elemento no nulo c/d tiene como inverso multiplicativo d/c. La división se define formalmente como el producto por el inverso del divisor.",
+      "ejemplo": "Para -3/4 ÷ 5/2: Invertimos el divisor a 2/5 y multiplicamos: (-3/4) * (2/5) = -6/20 = -3/10."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Álgebra y Ecuaciones Lineales en Z y Q",
+    "categoria": "Lenguaje Algebraico",
+    "dificultad": "Difícil",
+    "pregunta": "¿Cómo se traduce formalmente al lenguaje simbólico la expresión: 'El triple de, un número disminuido en 5, equivale a -27'?",
+    "opciones": [
+      "3x - 5 = -27",
+      "3 * (x - 5) = -27",
+      "3x - 15 = 27",
+      "x^3 - 5 = -27"
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Se traduce agrupando el bloque entre paréntesis: 3 * (x - 5) = -27.",
+    "respuesta_ampliada": {
+      "teoria": "La estructura 'el triple de... [una operación completa]' exige el uso de paréntesis. El factor 3 debe multiplicar a toda la diferencia (x - 5).",
+      "ejemplo": "Si fuera 'el triple de un número, disminuido en 5' se escribiría 3x - 5. Al ser 'el triple de, un número disminuido en 5', la expresión es 3 * (x - 5) = -27."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Geometría Métrica y Relaciones Angulares",
+    "categoria": "Ángulos",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cuándo decimos formalmente en geometría que dos ángulos son 'complementarios' en el plano?",
+    "opciones": [
+      "Cuando al medirse con el transportador dan exactamente el mismo valor absoluto.",
+      "Cuando la suma de sus medidas equivale exactamente a un ángulo recto (90°).",
+      "Cuando al sumarse forman un ángulo llano completo de 180°.",
+      "Cuando se ubican de forma opuesta por el vértice en un plano cartesiano."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Dos ángulos son complementarios si la suma de sus medidas es igual a 90°.",
+    "respuesta_ampliada": {
+      "teoria": "El complemento de un ángulo es la amplitud que le falta para llegar a medir 90 grados exactos. Es una relación métrica fundamental en la resolución de triángulos rectángulos y sistemas geométricos.",
+      "ejemplo": "Si un ángulo mide 35°, su ángulo complementario mide exactamente 55°, ya que 35° + 55° = 90°."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5: Funciones y Representación Cartesiana",
+    "categoria": "Concepto de Función",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué condición de unicidad y existencia debe cumplir una relación binaria entre dos conjuntos numéricos para ser clasificada como función?",
+    "opciones": [
+      "Cada valor de x debe tener múltiples valores asignados en y.",
+      "A cada valor de la variable independiente x le corresponde un único valor en la variable dependiente y.",
+      "Todos los valores de y deben ser siempre números enteros positivos.",
+      "La gráfica debe ser obligatoriamente una recta vertical sobre el eje x."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "A cada elemento del dominio (x) le corresponde un único elemento en el conjunto imagen (y).",
+    "respuesta_ampliada": {
+      "teoria": "Una relación es función si satisface dos condiciones formales: existencia (todo x del dominio tiene asignada una imagen) y unicidad (dicha imagen es única). De violarse la unicidad, deja de ser una función.",
+      "ejemplo": "Si al evaluar x = 2 la regla asignara simultáneamente y = 4 e y = -4, la relación no constituye una función."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Estadística y Probabilidad",
+    "categoria": "Sensibilidad de la Media",
+    "dificultad": "Difícil",
+    "pregunta": "¿Qué medida de tendencia central resulta ser la más vulnerable y distorsionada ante la presencia de un valor atípico extremo en la muestra?",
+    "opciones": [
+      "La Mediana.",
+      "La Moda.",
+      "La Media Aritmética.",
+      "Ninguna medida se ve afectada."
+    ],
+    "correcta": 2,
+    "respuesta_resumida": "La Media Aritmética es extremadamente sensible a la presencia de valores atípicos.",
+    "respuesta_ampliada": {
+      "teoria": "Debido a que el cálculo de la media incluye la suma algebraica de la totalidad de los valores, un dato numérico extremadamente alto o bajo desplaza artificialmente el promedio. La mediana, al basarse en la posición central, es mucho más robusta frente a valores atípicos.",
+      "ejemplo": "Salarios de 4 empleados de $100 y un quinto de $10.000: la media aritmética arroja $2.080 (poco representativa), mientras que la mediana se mantiene estable en $100."
+    }
+  }
+]

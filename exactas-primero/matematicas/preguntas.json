@@ -1,0 +1,154 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Sistemas de Números",
+    "categoria": "Números Naturales",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué es el conjunto de los números naturales y cuáles son sus propiedades básicas?",
+    "opciones": [
+      "Es el conjunto N = {1, 2, 3, 4, ...}, es infinito, ordenado y tiene un primer elemento.",
+      "Es el conjunto de números que incluye negativos, fracciones y decimales.",
+      "Es un conjunto finito que no posee un primer elemento definido.",
+      "Son únicamente los números pares utilizados para el conteo decimal."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Es el conjunto de los números que usamos para contar: N = {1, 2, 3, 4, ...}.",
+    "respuesta_ampliada": {
+      "teoria": "Se utiliza para contar elements. Decimos que es 'discreto' porque entre dos números naturales consecutivos (como el 4 y el 5) no existe ningún otro número natural.",
+      "ejemplo": "El sucesor de 1.099 es 1.100. El antecesor de 50 es 49. Entre el 7 y el 8 no existe ningún otro número natural."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Divisibilidad",
+    "categoria": "Criterios de Divisibilidad",
+    "dificultad": "Medio",
+    "pregunta": "¿Bajo qué condiciones un número natural es divisible por 6 al mismo tiempo?",
+    "opciones": [
+      "Cuando es divisible por 3 y termina en la cifra 6.",
+      "Cuando cumple simultáneamente con los criterios de divisibilidad del 2 y del 3.",
+      "Cuando la suma de sus cifras da exactamente 6, 12 o 18.",
+      "Cuando es un número par mayor a 60 unidades posicionales."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Es divisible por 6 si es divisible por 2 (par) y por 3 (suma de cifras múltiplo de 3) a la vez.",
+    "respuesta_ampliada": {
+      "teoria": "Como el 6 es el producto de 2 * 3, cualquier número que contenga de forma exacta al 6 debe ser obligatoriamente un número par que además responda al criterio del 3.",
+      "ejemplo": "138 es par (divisible por 2) y 1 + 3 + 8 = 12 (divisible por 3). Al cumplir ambas, 138 es divisible por 6 (138 / 6 = 23)."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Enteros y Fracciones",
+    "categoria": "Fracciones Equivalentes",
+    "dificultad": "Difícil",
+    "pregunta": "¿Cuándo podemos afirmar con total certeza científica que dos fracciones distintas son 'equivalentes'?",
+    "opciones": [
+      "Cuando tienen exactamente el mismo numerador pero diferentes denominadores primos.",
+      "Cuando representan la misma cantidad o porción del entero, aunque se escriban con números diferentes.",
+      "Cuando al sumarse dan como resultado final el elemento neutro uno.",
+      "Cuando ambas expresiones se ubican a la izquierda del origen en la recta Z."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "Son equivalentes si representan exactamente la misma porción del entero o unidad.",
+    "respuesta_ampliada": {
+      "teoria": "Una forma matemática infalible de comprobar la equivalencia consiste en multiplicar cruzado (numerador de la primera por denominador de la segunda, y viceversa). Si ambos productos dan igual, las fracciones son equivalentes.",
+      "ejemplo": "1/2 y 2/4 son equivalentes porque representan la mitad del objeto. Comprobación cruzada: 1 * 4 = 4 y 2 * 2 = 4."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Álgebra y Ecuaciones",
+    "categoria": "Resolución de Ecuaciones",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué valor numérico resuelve y verifica la ecuación con números enteros: x - 8 = -5?",
+    "opciones": [
+      "La solución es x = -13.",
+      "La solución es x = 3.",
+      "La solución es x = -3.",
+      "La solución es x = 13."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "La solución exacta es x = 3, aplicando las reglas de los signos en Z.",
+    "respuesta_ampliada": {
+      "teoria": "Dejamos sola a la 'x' pasando el 8 que está restando con la operación opuesta, que es la suma. Luego resolvemos la suma de enteros con distintos signos en el segundo miembro.",
+      "ejemplo": "x - 8 = -5 -> x = -5 + 8 -> x = 3. Verificación: 3 - 8 = -5."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5: Geometría Métrica",
+    "categoria": "Triángulos",
+    "dificultad": "Medio",
+    "pregunta": "¿Cuál es una propiedad universal obligatoria que cumple la suma de los tres ángulos internos de cualquier triángulo?",
+    "opciones": [
+      "La suma interna cambia según el tamaño que tengan los lados.",
+      "La suma interna es siempre igual a un ángulo llano de 180°.",
+      "La suma interna equivale siempre a un ángulo completo de 360°.",
+      "La suma interna es igual a 90° si el triángulo es pequeño."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "La suma de los ángulos interiores de absolutamente todo triángulo es siempre igual a 180°.",
+    "respuesta_ampliada": {
+      "teoria": "Es un teorema absoluto de la geometría plana. No importa si el triángulo es gigantesco, diminuto, equilátero o escaleno; al juntar sus tres esquinas sobre una recta siempre formarán un ángulo llano continuo.",
+      "ejemplo": "Si un triángulo tiene ángulos de 50° y 70° (suman 120°), el tercero valdrá obligatoriamente 60° para clavar el total en 180°."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Cuerpos Geométricos y Volúmenes",
+    "categoria": "Cilindro y Cono",
+    "dificultad": "Difícil",
+    "pregunta": "¿Cómo se relaciona el volumen de un cono con el de un cilindro de igual base y altura?",
+    "opciones": [
+      "El cono tiene la mitad del volumen del cilindro.",
+      "El cono tiene un tercio del volumen del cilindro.",
+      "El cono tiene el doble del volumen del cilindro.",
+      "Tienen exactamente el mismo volumen."
+    ],
+    "correcta": 1,
+    "respuesta_resumida": "El volumen del cono es un tercio del volumen del cilindro correspondiente.",
+    "respuesta_ampliada": {
+      "teoria": "La fórmula del volumen del cono es V = (π * r² * h) / 3. Por lo tanto, ocupa exactamente la tercera parte del volumen del cilindro de igual radio y altura.",
+      "ejemplo": "Si un cilindro tiene 300 cm³ de volumen, un cono con las mismas dimensiones tendrá 100 cm³."
+    }
+  },
+  {
+    "id": 7,
+    "unidad": "Unidad 7: Funciones y Gráficos",
+    "categoria": "Plano Cartesiano",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cómo se denominan los ejes horizontal y vertical que componen el plano cartesiano?",
+    "opciones": [
+      "Eje de Abscisas (x) y Eje de Ordenadas (y).",
+      "Eje de Ordenadas (x) y Eje de Abscisas (y).",
+      "Eje de Coordenadas (x) y Eje de Origen (y).",
+      "Eje de Pendientes (x) y Eje de Raíces (y)."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "El eje horizontal es el de Abscisas (x) y el vertical el de Ordenadas (y).",
+    "respuesta_ampliada": {
+      "teoria": "El sistema cartesiano utiliza dos rectas perpendiculares: el eje 'x' (abscisas) y el eje 'y' (ordenadas), intersecándose en el origen (0,0).",
+      "ejemplo": "En el punto (4, 7), 4 es la abscisa y 7 es la ordenada."
+    }
+  },
+  {
+    "id": 8,
+    "unidad": "Unidad 8: Estadística y Probabilidad",
+    "categoria": "Regla de Laplace",
+    "dificultad": "Medio",
+    "pregunta": "Si se lanza un dado regular de 6 caras, ¿cuál es la probabilidad de obtener un número par?",
+    "opciones": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "correcta": 2,
+    "respuesta_resumida": "La probabilidad es de 1/2 (o 50%).",
+    "respuesta_ampliada": {
+      "teoria": "Aplicando la regla de Laplace: P(A) = Casos favorables / Casos posibles. Los pares son {2, 4, 6} (3 favorables de 6 posibles).",
+      "ejemplo": "P(Par) = 3 / 6 = 1/2 = 0,5 = 50%."
+    }
+  }
+]

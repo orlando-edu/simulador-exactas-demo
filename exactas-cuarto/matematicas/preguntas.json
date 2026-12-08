@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "unidad": "Unidad 1: Conjuntos Numéricos, Números Reales y Radicales",
+    "categoria": "Conjuntos Numéricos y Propiedades de los Números Reales",
+    "dificultad": "Fácil",
+    "pregunta": "¿Cuál de los siguientes números pertenece al conjunto de los números irracionales (ℝ \\ ℚ)?",
+    "opciones": [
+      "√2",
+      "0,75",
+      "-3/4",
+      "0,333..."
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "√2 es un número irracional porque no puede expresarse como cociente de dos enteros y tiene infinitas cifras decimales no periódicas.",
+    "respuesta_ampliada": {
+      "teoria": "Los números racionales (ℚ) incluyen a todos los que pueden escribirse como a/b con a, b ∈ ℤ y b ≠ 0 (decimales exactos o periódicos). Los irracionales tienen expansión decimal infinita no periódica.",
+      "ejemplo": "0,75 = 3/4 y 0,333... = 1/3 son racionales; √2 ≈ 1,41421356... es irracional."
+    }
+  },
+  {
+    "id": 2,
+    "unidad": "Unidad 2: Ecuaciones, Inecuaciones y Sistemas de Ecuaciones",
+    "categoria": "Ecuaciones Cuadráticas y Discriminante",
+    "dificultad": "Medio",
+    "pregunta": "¿Cuál es el valor del discriminante Δ = b^2 - 4ac de la ecuación 2x^2 - 4x + 5 = 0?",
+    "opciones": [
+      "-24",
+      "24",
+      "56",
+      "-4"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Con a = 2, b = -4 y c = 5: Δ = (-4)^2 - 4(2)(5) = 16 - 40 = -24.",
+    "respuesta_ampliada": {
+      "teoria": "Como Δ = -24 < 0, la ecuación no tiene raíces reales.",
+      "ejemplo": "(-4)^2 = 16 y 4 · 2 · 5 = 40; 16 - 40 = -24."
+    }
+  },
+  {
+    "id": 3,
+    "unidad": "Unidad 3: Funciones, Función Lineal y Función Cuadrática",
+    "categoria": "Formas Polinómica, Canónica y Factorizada de la Cuadrática",
+    "dificultad": "Difícil",
+    "pregunta": "¿Cuál es la fórmula de la función cuadrática cuya gráfica tiene raíces x_1 = -1 y x_2 = 3 y pasa por el punto (0, -3)?",
+    "opciones": [
+      "f(x) = (x + 1)(x - 3) = x^2 - 2x - 3",
+      "f(x) = -(x + 1)(x - 3) = -x^2 + 2x + 3",
+      "f(x) = 2(x + 1)(x - 3) = 2x^2 - 4x - 6",
+      "f(x) = (x - 1)(x + 3) = x^2 + 2x - 3"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "En forma factorizada: f(x) = a(x - (-1))(x - 3) = a(x + 1)(x - 3). Evaluando en (0, -3): -3 = a(1)(-3) = -3a => a = 1.",
+    "respuesta_ampliada": {
+      "teoria": "La forma factorizada f(x) = a(x - x_1)(x - x_2) resulta muy cómoda cuando se conocen las raíces reales.",
+      "ejemplo": "f(0) = (0 + 1)(0 - 3) = -3, verificando el paso por (0, -3)."
+    }
+  },
+  {
+    "id": 4,
+    "unidad": "Unidad 4: Polinomios, Factorización y Expresiones Algebraicas Racionales",
+    "categoria": "Teorema del Resto y Regla de Ruffini",
+    "dificultad": "Fácil",
+    "pregunta": "¿Qué establece el Teorema del Resto al dividir un polinomio P(x) entre (x - a)?",
+    "opciones": [
+      "Que el resto de la división de P(x) por (x - a) es igual a P(a)",
+      "Que el cociente siempre es igual a P(a)",
+      "Que el resto es siempre cero para cualquier valor de a",
+      "Que el grado del resto es igual al grado de P(x)"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Por el algoritmo de la división, P(x) = (x - a) · C(x) + R; evaluando en x = a se obtiene P(a) = 0 · C(a) + R = R.",
+    "respuesta_ampliada": {
+      "teoria": "Si el divisor es (x + a), se evalúa en x = -a, ya que x + a = x - (-a).",
+      "ejemplo": "El resto de dividir x^3 - 2x + 5 entre (x - 1) es P(1) = 1 - 2 + 5 = 4."
+    }
+  },
+  {
+    "id": 5,
+    "unidad": "Unidad 5: Trigonometría en el Triángulo Rectángulo y Oblicuángulo",
+    "categoria": "Razones Trigonométricas en el Triángulo Rectángulo",
+    "dificultad": "Medio",
+    "pregunta": "¿Qué ocurre con el valor de sen α a medida que un ángulo agudo α aumenta de 0° a 90°?",
+    "opciones": [
+      "Aumenta estrictamente desde 0 hasta 1",
+      "Disminuye estrictamente desde 1 hasta 0",
+      "Permanece constante igual a 1/2",
+      "Aumenta hasta ∞"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "En el primer cuadrante (de 0° a 90°), el seno es creciente: sen 0° = 0, sen 30° = 0,5, sen 45° ≈ 0,707, sen 60° ≈ 0,866 y sen 90° = 1.",
+    "respuesta_ampliada": {
+      "teoria": "En cambio, en el intervalo de 0° a 90°, el coseno es decreciente (pasa de cos 0° = 1 a cos 90° = 0).",
+      "ejemplo": "sen 30° = 0,5 < sen 60° ≈ 0,866."
+    }
+  },
+  {
+    "id": 6,
+    "unidad": "Unidad 6: Estadística Descriptiva y Probabilidad Básica",
+    "categoria": "Medidas de Dispersión: Rango, Varianza y Desvío Estándar",
+    "dificultad": "Difícil",
+    "pregunta": "¿Cuál es la varianza poblacional σ^2 de los datos {2, 4, 6} (cuya media es μ = 4)?",
+    "opciones": [
+      "8/3 (aproximadamente 2,67)",
+      "4",
+      "2",
+      "8"
+    ],
+    "correcta": 0,
+    "respuesta_resumida": "Desvíos respecto de μ = 4: (2 - 4)^2 = 4, (4 - 4)^2 = 0, (6 - 4)^2 = 4. La varianza poblacional es σ^2 = (4 + 0 + 4) / 3 = 8 / 3 ≈ 2,67.",
+    "respuesta_ampliada": {
+      "teoria": "La varianza poblacional es el promedio de los cuadrados de las diferencias respecto de la media μ.",
+      "ejemplo": "El desvío estándar poblacional correspondiente es σ = √(8/3) ≈ 1,63."
+    }
+  }
+]
