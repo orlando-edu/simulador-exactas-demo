@@ -1,4 +1,4 @@
-const CACHE_NAME = 'simulador-exactas-unificado-v2';
+const CACHE_NAME = 'simulador-exactas-unificado-v3';
 
 const ANIOS = [
   'exactas-primero',

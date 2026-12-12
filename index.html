@@ -489,11 +489,72 @@
     .btn-primary:hover {
       background-color: #155ec9;
     }
+.btn-licencia {
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+@media (max-width: 768px) {
+  header {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding: 10px 12px !important;
+  }
+
+  .brand-group {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+
+  .acciones-header {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+
+  .btn-licencia,
+  .btn-instalar {
+    white-space: nowrap !important;
+    font-size: 0.8rem !important;
+    padding: 6px 12px !important;
+    border-radius: 999px !important;
+  }
+
+  .tabs {
+    width: 100% !important;
+    flex: 0 0 auto !important;
+    display: flex !important;
+    justify-content: center !important;
+    border-top: 1px solid rgba(148, 163, 184, 0.2);
+    padding-top: 6px !important;
+    overflow: visible !important;
+  }
+
+  .tab-btn {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
+    font-size: 0.82rem !important;
+    padding: 8px 4px !important;
+  }
+}
 
     </style>
 </head>
 <body>
-<div class="demo-ribbon">✨ VERSIÓN DEMO INTERACTIVA • Secundaria 1º a 6º Año</div>
+<div class="demo-ribbon">✨ DEMO INTERACTIVA • 1º a 6º Año</div>
 
    <!-- Botón circular compacto -->
   <button type="button" id="openHelpBtn" class="help-fab" title="Guía rápida" aria-label="Abrir guía rápida">?</button>
@@ -519,8 +580,9 @@
 
         <div class="acciones-header">
             <button id="btnInstalarPWA" class="btn-instalar" style="display: none;">📲 Instalar App</button>
-            <button id="btnEstadoLicencia" class="btn-licencia" onclick="abrirModalDesbloqueo()">🔓 Pase / Código</button>
-        </div>
+           <button type="button" id="btnEstadoLicencia" class="btn-licencia" onclick="abrirModalDemo()">
+  🔓 Obtener App Completa
+</button>
 
         <nav class="tabs">
             <button class="tab-btn active" data-subject="mate" onclick="seleccionarMateria('mate')">
@@ -777,53 +839,7 @@ modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); }
     });
   </script>
 
-   <!-- MODAL DE DESBLOQUEO UNIFICADO (DEMO Y APP COMPLETA) -->
-<div id="modal-desbloqueo" class="modal-overlay" style="display: none;">
-  <div class="modal-caja">
-    <button class="modal-cerrar" onclick="cerrarModalDesbloqueo()">✕</button>
-    
-    <div class="modal-badge">Acceso Completo • 1º a 6º Año</div>
-    <h2>Desbloqueá todos los simulacros</h2>
-    <p class="modal-subtitulo">Matemática, Física y Química sin límites y 100% sin conexión a internet.</p>
-
-    <!-- Opción 1: Pago único Mercado Pago -->
-    <div class="opcion-box destacada">
-      <h3>🎓 Pase Anual App Completa (1 Año)</h3>
-      <p>Los 6 años y las 3 materias juntos. Pago único, sin cuotas ni débitos automáticos.</p>
-      <a id="btn-mercadopago" href="https://mpago.la/2ZsvM3G" target="_blank" class="btn-mp">
-        💳 Activar Pase Completo ($24.900)
-      </a>
-    </div>
-
-    <div class="separador"><span>O si ya tenés tu clave de acceso</span></div>
-
-    <!-- Opción 2: Código de Pase Individual o Cooperadora -->
-    <div class="opcion-box">
-      <label for="input-codigo-escuela">Código de Pase o Cooperadora:</label>
-      <div class="input-grupo">
-        <input type="text" id="input-codigo-escuela" placeholder="Ej: EX26-A7K9" />
-        <button onclick="procesarCodigo()">Validar</button>
-      </div>
-      <p id="mensaje-codigo" class="mensaje-estado"></p>
-    </div>
-
-    <!-- AVISO DE NAVEGADOR Y SOPORTE WHATSAPP -->
-    <div class="soporte-box">
-      <p class="aviso-navegador">
-        📱 <strong>Importante:</strong> Activá el código en el celular y navegador (Chrome/Safari) que va a usar el alumno para estudiar.
-      </p>
-      <p class="texto-wa">
-        ¿Ya pagaste y no se activó? Escribinos por WhatsApp con tu comprobante:
-      </p>
-      <a href="https://wa.me/5493415551234?text=Hola!%20Ya%20realic%C3%A9%20el%20pago%20del%20Simulador%20de%20Exactas%20y%20te%20env%C3%ADo%20mi%20comprobante" 
-         target="_blank" 
-         class="btn-wa">
-        💬 Enviar comprobante por WhatsApp
-      </a>
-    </div>
-
-  </div>
-</div>
+ <!-- MODAL DE COMPRA (SOLO VERSIÓN DEMO) -->
 
 <style>
   .modal-overlay {
@@ -901,26 +917,92 @@ modal.addEventListener("click", (e) => { if (e.target === modal) closeModal(); }
 
 <script>
   function abrirModalDesbloqueo() {
-    document.getElementById('modal-desbloqueo').style.display = 'flex';
-  }
-  function cerrarModalDesbloqueo() {
-    document.getElementById('modal-desbloqueo').style.display = 'none';
-  }
-  function procesarCodigo() {
-    const input = document.getElementById('input-codigo-escuela').value;
-    const msg = document.getElementById('mensaje-codigo');
-    const resultado = canjearCodigoEscuela(input); // Función de licencias.js
-    
-    msg.textContent = resultado.mensaje;
-    msg.style.color = resultado.exito ? '#16a34a' : '#dc2626';
-    
-    if (resultado.exito) {
-      setTimeout(() => {
-        cerrarModalDesbloqueo();
-        location.reload(); // Recarga para desbloquear la interfaz
-      }, 1200);
+    const modales = document.querySelectorAll('#modal-desbloqueo');
+    const modal = modales[modales.length - 1];
+    if (!modal) return;
+
+    if (modal.parentElement !== document.body) {
+      document.body.appendChild(modal);
     }
+
+    const btnCerrar = modal.querySelector('.modal-cerrar');
+    if (btnCerrar) btnCerrar.style.display = 'inline-flex';
+
+    modal.style.position = 'fixed';
+    modal.style.inset = '0';
+    modal.style.zIndex = '99999';
+    modal.style.display = 'flex';
   }
+
+  function cerrarModalDesbloqueo() {
+    document.querySelectorAll('#modal-desbloqueo').forEach((m) => {
+      m.style.display = 'none';
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('btnEstadoLicencia');
+    if (btn) {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        abrirModalDesbloqueo();
+      });
+    }
+  });
+
+  window.addEventListener('click', (e) => {
+    if (e.target && e.target.id === 'modal-desbloqueo') {
+      cerrarModalDesbloqueo();
+    }
+  });
+</script>
+
+<div id="modal-demo-compra" style="display:none; position:fixed; inset:0; z-index:2147483647; background:rgba(15,23,42,.82); align-items:center; justify-content:center; padding:16px; box-sizing:border-box; font-family:system-ui,-apple-system,sans-serif;">
+  <div style="background:#fff; color:#1e293b; border-radius:16px; max-width:420px; width:100%; padding:22px; position:relative; text-align:center; box-shadow:0 20px 25px -5px rgba(0,0,0,.3);">
+    <button type="button" id="cerrar-modal-demo" aria-label="Cerrar" style="position:absolute; top:12px; right:12px; width:34px; height:34px; border:none; border-radius:50%; background:#f1f5f9; color:#334155; font-size:16px; font-weight:700; cursor:pointer; display:inline-flex; align-items:center; justify-content:center;">✕</button>
+
+    <div style="display:inline-block; background:#dbeafe; color:#1d4ed8; font-size:11px; font-weight:700; padding:4px 12px; border-radius:20px; margin-bottom:6px; text-transform:uppercase;">Acceso Completo • 1º a 6º Año</div>
+    <h2 style="margin:4px 0 6px; font-size:20px; color:#0f172a;">Desbloqueá todos los simulacros</h2>
+    <p style="font-size:13.5px; color:#475569; margin:0 0 16px;">Matemática, Física y Química sin límites y 100% sin conexión a internet.</p>
+
+    <div style="background:#f0f9ff; border:1px solid #009ee3; border-radius:12px; padding:14px; text-align:left;">
+      <h3 style="margin:0 0 4px; font-size:15px; color:#0f172a;">🎓 Pase Anual App Completa (1 Año)</h3>
+      <p style="margin:0 0 10px; font-size:12.5px; color:#475569;">Los 6 años y las 3 materias juntos. Pago único, sin cuotas ni débitos automáticos.</p>
+      <a href="https://mpago.la" target="_blank" rel="noopener noreferrer" style="display:block; text-align:center; background:#009ee3; color:#fff; text-decoration:none; font-weight:700; padding:12px; border-radius:8px; font-size:14px;">
+        💳 Activar Pase Completo ($24.900)
+      </a>
+    </div>
+
+    <div style="margin-top:14px; padding-top:12px; border-top:1px solid #e2e8f0;">
+      <p style="background:#fef3c7; color:#92400e; font-size:12px; padding:8px 10px; border-radius:8px; margin:0 0 10px; line-height:1.35; text-align:left;">
+        📱 <strong>Importante:</strong> Activá el código en el celular y navegador (Chrome/Safari) que va a usar el alumno para estudiar.
+      </p>
+      <p style="font-size:12.5px; color:#475569; margin:0 0 8px; line-height:1.35;">
+        ¿Ya pagaste y no se activó? Escribinos por WhatsApp con tu comprobante:
+      </p>
+      <a href="https://wa.me" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; justify-content:center; gap:6px; background:#22c55e; color:#fff; text-decoration:none; font-weight:700; font-size:13px; padding:10px 16px; border-radius:8px; width:100%; box-sizing:border-box;">
+        💬 Enviar comprobante por WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+  function abrirModalDemo() {
+    const m = document.getElementById('modal-demo-compra');
+    if (m) m.style.display = 'flex';
+  }
+  function cerrarModalDemo() {
+    const m = document.getElementById('modal-demo-compra');
+    if (m) m.style.display = 'none';
+  }
+  document.getElementById('cerrar-modal-demo').addEventListener('click', cerrarModalDemo);
+  document.getElementById('modal-demo-compra').addEventListener('click', (e) => {
+    if (e.target.id === 'modal-demo-compra') cerrarModalDemo();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') cerrarModalDemo();
+  });
 </script>
 
 </body>
